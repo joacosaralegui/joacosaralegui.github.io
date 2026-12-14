@@ -1,0 +1,2424 @@
+{
+ "EN": {
+  "navLabel": "Main",
+  "nav": [
+   {
+    "href": "#mission",
+    "label": "Mission"
+   },
+   {
+    "href": "#work",
+    "label": "Work"
+   },
+   {
+    "href": "#cv",
+    "label": "CV"
+   },
+   {
+    "href": "#contact",
+    "label": "Contact"
+   }
+  ],
+  "role": "Engineer & product leader",
+  "h1a": "Technology to amplify ",
+  "h1mark": "the people we trust",
+  "h1b": ".",
+  "lead": "For many years I've helped journalists, fact-checkers, creators and community organizations put technology to work for their communities. I've led the teams, alliances and open tools that let them adopt AI on their own terms. Now I'm bringing those tools together in one open platform, so any small newsroom can use AI safely to serve its community.",
+  "since": "Since 2018, long before generative AI went mainstream, I’ve been building technology for public-interest journalism, always in alliance: starting small with one newsroom, then opening and expanding what works.",
+  "reach": "Tools used by fact-checkers, newsrooms and creators from Argentina to the United States, and by about a million people a year.",
+  "ctaWork": "See the work",
+  "ctaContact": "Get in touch",
+  "impactLabel": "Impact",
+  "stats": [
+   {
+    "n": "~1M",
+    "l": "people a year use Desgrabador"
+   },
+   {
+    "n": "64",
+    "l": "outlets and organizations supported by Chequeabot"
+   },
+   {
+    "n": "7",
+    "l": "countries where Chequeabot is used"
+   },
+   {
+    "n": "13",
+    "l": "newsrooms run the open-source AI assistant"
+   },
+   {
+    "n": "2018",
+    "l": "building AI for journalism"
+   }
+  ],
+  "missionLabel": "My mission",
+  "missionQ": "The newsrooms closest to their communities should have the best tools.",
+  "mission": [
+   {
+    "text": "AI has made building software cheaper than ever. What's still scarce is the expertise to make it fit a newsroom's work and community. Large outlets can hire it. Small ones can't."
+   },
+   {
+    "text": "That's what my team brings. We build tools alongside the people who use them and gather them in one open platform, where each newsroom takes what it needs, keeps control of its data and shares its progress with everyone."
+   }
+  ],
+  "workTitle": "Work",
+  "workSub": "Open, collaborative solutions built with the people and organizations who keep their communities informed, grown from a first prototype into tools used across the region.",
+  "kProblem": "The problem",
+  "kContrib": "The approach",
+  "kImpact": "What changed",
+  "lProduct": "Product",
+  "lCode": "Code",
+  "lStory": "Story",
+  "lCase": "Case study",
+  "lDemo": "Live demo",
+  "lSource": "Source",
+  "cDes": {
+   "kind": "· transcription tool",
+   "sum": "I wrote the first version in 2019 to save reporters hours of manual transcription and opened it to everyone. In 2025 I led its relaunch with AI and supporter plans: what began as an internal tool became a source of income that helps sustain an independent fact-checking newsroom.",
+   "role": "Creator · product lead",
+   "one": "Used by about a million people a year, it is free for anyone, and its supporter plans now help fund the journalism that created it. I wrote the first version in 2019 and opened it to everyone; in 2025 I led its relaunch with AI, turning an internal tool into a source of income that helps sustain independent fact-checking.",
+   "p": "Reporters lose hours transcribing by hand, time small teams cannot spare.",
+   "c": "Wrote the first version in 2019, opened it to the public and led its relaunch with AI and supporter plans in 2025.",
+   "i": "About a million people a year use it, and an internal tool became a source of income for a fact-checking newsroom."
+  },
+  "cChq": {
+   "sum": "Finding claims worth checking across dozens of outlets and live debates by hand is slow. I joined the team behind Chequeabot in 2018, led it for more than five years and rebuilt it end to end. Fact-checkers in 7 countries use it, and by 2020 half of the newsroom’s checks of political leaders started from claims it found.",
+   "role": "Core developer since 2018 · lead for 5+ years",
+   "one": "An AI platform that spots checkable claims, finds earlier fact-checks and transcribes live events. I joined the team in 2018, led it for more than five years, and in 2025 we rebuilt it as a suite of apps used by fact-checkers across Latin America.",
+   "p": "Finding claims worth checking across dozens of outlets, speeches and live debates by hand is slow and biased toward the capital.",
+   "c": "Joined the small team behind it in 2018, then led it for more than five years and rebuilt the current platform end to end.",
+   "i": "Used in 7 countries. By 2020, half of the newsroom’s checks of political leaders’ claims started from phrases it found."
+  },
+  "cAsi": {
+   "sum": "Small newsrooms were each reinventing the same AI prompts on their own. I turned my News Product Alliance capstone into an open tool any newsroom can adapt, shaped with La Silla Vacía, Comprova and Factchequeado. It now runs in 13 newsrooms in Latin America and the U.S., with a shared prompt library in three languages.",
+   "name": "AI newsroom assistant",
+   "role": "Product & engineering lead",
+   "one": "An open-source Chrome extension that brings AI tasks to any web page or document, from editing stories to finding checkable claims. It began as my News Product Alliance capstone, was shaped with La Silla Vacía, Comprova and Factchequeado, and now runs in 13 newsrooms with a shared prompt library in three languages.",
+   "p": "Small newsrooms were experimenting with AI alone, each reinventing the same prompts and workflows.",
+   "c": "Designed it as my News Product Alliance capstone and shaped it with La Silla Vacía, Comprova and Factchequeado, who tested it in their newsrooms and contributed prompts. Any newsroom can edit tasks, add new ones and share them in two clicks, using its own OpenAI key.",
+   "i": "Runs in 13 newsrooms in Latin America and the U.S., with a shared regional prompt library in Spanish, Portuguese and English. Backed by four grants including JournalismAI."
+  },
+  "cDat": {
+   "role": "Co-builder",
+   "one": "An AI agent that finds the statistical claims in a story, checks them against the World Bank’s open Data360 data and returns a short explanation with a chart, so readers get the context a viral number leaves out.",
+   "p": "Claims with numbers spread fast and without the context to judge them.",
+   "c": "Co-built the prototype: an AI agent that finds statistical claims and checks them against World Bank Data360 through its open MCP server.",
+   "i": "Won the World Bank and Media Party DATA360 Global Challenge among 30+ projects."
+  },
+  "cMon": {
+   "role": "Team lead",
+   "one": "Ranks posts across six platforms so a small team can spot Spanish-language disinformation in the U.S.",
+   "p": "Disinformation aimed at Latinos spreads across YouTube, TikTok, X, Telegram, Instagram and Facebook faster than anyone can scroll.",
+   "c": "Led the team in the NYU AI & Local News Challenge, ranking posts with topic clustering, sentence embeddings and newsroom feedback.",
+   "i": "Its first version went into testing in Factchequeado’s newsroom."
+  },
+  "lDoc": "How we built it",
+  "cNun": {
+   "sum": "Comments are one of the few direct lines between a newsroom and its community, but nobody can read thousands a week. I designed and built AI agents that sort them by sentiment and intention and send editors a twice-daily digest of recurring topics and open questions, so the newsroom can answer what its audience actually asks.",
+   "role": "Lead engineer and designer",
+   "one": "An AI tool that helps newsrooms reconnect with their communities. Comments are one of the few direct lines between a newsroom and its audience, but nobody can read thousands a week, so I designed and built a system that analyzes them regularly and turns them into precise, actionable insight for the newsroom.",
+   "p": "Comments are one of the few direct lines between a newsroom and its community. At thousands a week across platforms, nobody can read them all, and real questions go unanswered.",
+   "c": "Designed and built the AI agents that sort comments by sentiment and intention, even reading humour and irony, and rank and summarise them for editors, who decide what to answer and how.",
+   "i": "Twice a day, editors get a Slack digest of recurring topics and open questions from their audience. Developed in IPI’s Global AI Accelerator, presented at Media Party 2026 and cited by the Inter American Press Association as a way to reconnect with audiences."
+  },
+  "cPan": {
+   "name": "Regional disinformation trends",
+   "role": "Built with the Innovation & Product team",
+   "one": "A shared view of disinformation across Latin America: it gathers the fact-checks that organizations in the LatamChequea network already publish, classifies them with AI under human review, and shows the narratives that repeat across borders so fact-checkers can see them coming.",
+   "p": "Each fact-checker sees its own country. Narratives that jump borders are hard to spot without shared data.",
+   "c": "Collects published fact-checks, classifies them with a language model and offers an assistant to explore narratives and events. A person approves everything the AI proposes.",
+   "i": "Fed by five organizations in Argentina, Brazil, Chile, Colombia and Mexico, built for the LatamChequea network of 47 organizations."
+  },
+  "moreTitle": "More projects",
+  "lRelaunch": "The 2025 relaunch",
+  "cBot": {
+   "role": "Project lead · with Ignacio Ferreiro and Dolores Pujol",
+   "one": "An AI bot that structures, sorts and summarizes Argentina’s Official Gazette so anyone can follow what the government publishes.",
+   "c": "Led the team with Ignacio Ferreiro and Dolores Pujol at the Media Party hackathon, from the idea to a working prototype.",
+   "i": "First prize at the Media Party 2024 hackathon, won with Ignacio Ferreiro and Dolores Pujol, and support to keep developing it."
+  },
+  "tl": {
+   "y25": [
+    {
+     "k": "Talk",
+     "t": "FITS Bogotá 2025: technology for critical digital citizenship",
+     "url": "https://www.linkedin.com/in/joacosaralegui/recent-activity/all/"
+    }
+   ],
+   "y23": [
+    {
+     "k": "Talk",
+     "t": "FITS 2023: “Technology and community: innovation against disinformation” (lightning talk)",
+     "url": "https://www.fits.ong/industriasculturales"
+    }
+   ],
+   "rv": {
+    "when": "Working on",
+    "hasI": true,
+    "hasAl": true,
+    "alLabel": "Built for",
+    "al": [
+     {
+      "t": "Spanish-language local newsrooms (U.S.)"
+     },
+     {
+      "t": "Latino communities"
+     }
+    ],
+    "ln": [
+     {
+      "t": "Code",
+      "url": "https://github.com/factchequeado-com/puente-scaling-trust"
+     }
+    ],
+    "hasLn": true,
+    "aw": [],
+    "hasAw": false,
+    "mx": [
+     {
+      "k": "Story",
+      "t": "ChatMigrante, the experience it builds on",
+      "url": "https://factchequeado.com/press-releases/20250312/factchequeado-presenta-chatmigrante/"
+     }
+    ],
+    "hasMx": true
+   },
+   "ia": {
+    "when": "Working on",
+    "hasI": false,
+    "hasAl": true,
+    "alLabel": "With 12 newsrooms in the U.S. and Puerto Rico, backed by",
+    "al": [
+     {
+      "t": "Patrick J. McGovern Foundation"
+     }
+    ],
+    "ln": [],
+    "hasLn": false,
+    "aw": [],
+    "hasAw": false,
+    "mx": [
+     {
+      "k": "Press",
+      "t": "Factchequeado and the Patrick J. McGovern Foundation partner to advance AI for good in Latino communities",
+      "url": "https://iqlatino.org/factchequeado-and-the-patrick-j-mcgovern-foundation-partner-to-advance-ai-for-good-in-latino-communities/"
+     },
+     {
+      "k": "Story",
+      "t": "12 newsrooms selected for IA Impulsa",
+      "url": "https://factchequeado.com/institucional/20260120/12-news-organizations-selected-for-ia-impulsa-factchequeados-ai-acceleration-program-for-media-serving-latino-communities-in-the-united-states/"
+     }
+    ],
+    "hasMx": true
+   },
+   "nun": {
+    "hasAl": false,
+    "alLabel": "Developed in",
+    "al": [
+     {
+      "t": "IPI Global AI Accelerator · 15 media worldwide"
+     }
+    ],
+    "hasI": true,
+    "when": "",
+    "ln": [],
+    "aw": [
+     {
+      "y": "2026",
+      "t": "IPI Global AI Accelerator",
+      "url": "https://ipi.media/meet-15-media-in-ipis-first-global-ai-accelerator-2026-cohort/"
+     }
+    ],
+    "mx": [
+     {
+      "k": "Press",
+      "t": "SIP: Nunchi as an example of integrating AI and reconnecting with audiences",
+      "url": "https://www.sipiapa.org/mas-alla-del-experimento-como-integrar-la-ia-y-reconectar-las-audiencias-n1301568"
+     },
+     {
+      "k": "Talk",
+      "t": "Presented at Media Party 2026, covered by La Nación",
+      "url": "https://www.lanacion.com.ar/economia/IA/volumen-y-velocidad-no-implican-calidad-la-nacion-clarin-e-infobae-debatieron-en-la-media-party-2026-nid30102026/"
+     },
+     {
+      "k": "Op-ed",
+      "t": "La Prensa: AI, journalism and innovation in newsrooms",
+      "url": "https://www.laprensani.com/2026/11/25/opinion/3816133-ia-periodismo-innovacion-medios"
+     }
+    ],
+    "hasLn": false,
+    "hasAw": true,
+    "hasMx": true
+   },
+   "dat": {
+    "hasAl": true,
+    "alLabel": "With",
+    "al": [
+     {
+      "t": "World Bank Data360"
+     },
+     {
+      "t": "Media Party"
+     }
+    ],
+    "hasI": false,
+    "when": "",
+    "ln": [
+     {
+      "t": "Live demo",
+      "url": "https://datilia.chequeado.com"
+     },
+     {
+      "t": "Code",
+      "url": "https://github.com/chequeado/datilia"
+     }
+    ],
+    "aw": [
+     {
+      "y": "2026",
+      "t": "DATA360 Global Challenge",
+      "url": "https://chequeado.com/datilia-convierte-una-frase-que-circula-en-un-grafico-que-la-explica-y-encima-se-gano-un-premio/"
+     }
+    ],
+    "mx": [
+     {
+      "k": "Story",
+      "t": "Datilia turns a viral phrase into a chart that explains it",
+      "url": "https://chequeado.com/datilia-convierte-una-frase-que-circula-en-un-grafico-que-la-explica-y-encima-se-gano-un-premio/"
+     }
+    ],
+    "hasLn": true,
+    "hasAw": true,
+    "hasMx": true
+   },
+   "pan": {
+    "hasAl": true,
+    "alLabel": "Built for LatamChequea, with data from",
+    "al": [
+     {
+      "t": "Chequeado"
+     },
+     {
+      "t": "Estadão Verifica"
+     },
+     {
+      "t": "Mala Espina"
+     },
+     {
+      "t": "La Silla Vacía"
+     },
+     {
+      "t": "Animal Político"
+     }
+    ],
+    "hasI": false,
+    "when": "",
+    "ln": [],
+    "aw": [],
+    "mx": [
+     {
+      "k": "Write-up",
+      "t": "How we built the prototype for LatamChequea",
+      "url": "https://latamchequea.com/wp-content/uploads/2026/12/Panel-Regional-de-Tendencias-de-Desinformacion-Como-construimos-el-prototipo-para-LatamChequea.pdf"
+     },
+     {
+      "k": "Network",
+      "t": "LatamChequea: innovation work with the network",
+      "url": "https://latamchequea.com/innovacion"
+     }
+    ],
+    "hasLn": false,
+    "hasAw": false,
+    "hasMx": true
+   },
+   "des": {
+    "hasAl": true,
+    "alLabel": "Used by ~1M people a year",
+    "al": [
+     {
+      "t": "Journalists"
+     },
+     {
+      "t": "Students"
+     },
+     {
+      "t": "Teachers"
+     },
+     {
+      "t": "Content creators"
+     }
+    ],
+    "hasI": true,
+    "when": "2019 → relaunched 2025",
+    "ln": [
+     {
+      "t": "Product",
+      "url": "https://chequeado.com/desgrabador"
+     },
+     {
+      "t": "Code",
+      "url": "https://github.com/chequeado/desgrabador"
+     }
+    ],
+    "aw": [],
+    "mx": [
+     {
+      "k": "Story",
+      "t": "The 2025 relaunch: AI, community and sustainability",
+      "url": "https://chequeado.com/desgrabador-con-ia-superpoder-para-transcribir-comunidad-para-sostener-periodismo-para-transformar/"
+     },
+     {
+      "k": "Press",
+      "t": "Laboratorio de Periodismo: from internal tool to sustainability",
+      "url": "https://laboratoriodeperiodismo.org/de-herramienta-interna-a-recurso-para-la-sustentabilidad-el-camino-del-desgrabador-de-chequeado/"
+     },
+     {
+      "k": "Press",
+      "t": "LatAm Journalism Review: newsrooms turning their AI tools into businesses",
+      "url": "https://latamjournalismreview.org/articles/these-news-outlets-built-ai-tools-to-solve-newsroom-problems-now-theyre-turning-them-into-businesses/"
+     },
+     {
+      "k": "Story",
+      "t": "2019: the first public Desgrabador",
+      "url": "https://chequeado.com/queres-desgrabar-un-video-de-youtube-en-unos-segundos-usa-el-desgrabador-que-desarrollamos-en-chequeado/"
+     }
+    ],
+    "hasLn": true,
+    "hasAw": false,
+    "hasMx": true
+   },
+   "asi": {
+    "hasAl": true,
+    "alLabel": "In 13 newsrooms, shaped with",
+    "al": [
+     {
+      "t": "La Silla Vacía"
+     },
+     {
+      "t": "Comprova"
+     },
+     {
+      "t": "Factchequeado"
+     }
+    ],
+    "hasI": true,
+    "when": "2024 → open source 2025",
+    "ln": [
+     {
+      "t": "Code",
+      "url": "https://github.com/chequeado/asistente-ia-plugin"
+     },
+     {
+      "t": "Regional prompt library",
+      "url": "https://github.com/chequeado/asistente-ia-plugin/wiki"
+     }
+    ],
+    "aw": [
+     {
+      "y": "2024",
+      "t": "JournalismAI Innovation Challenge",
+      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+     },
+     {
+      "y": "2026",
+      "t": "News Product Management Certification",
+      "url": "https://newsproduct.org/news-product-management-certification"
+     }
+    ],
+    "mx": [
+     {
+      "k": "Press",
+      "t": "JournalismAI: building AI accessibility for fact-checkers",
+      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+     }
+    ],
+    "hasLn": true,
+    "hasAw": true,
+    "hasMx": true
+   },
+   "chq": {
+    "hasAl": true,
+    "alLabel": "Used in 7 countries, including",
+    "al": [
+     {
+      "t": "Verificat"
+     },
+     {
+      "t": "Maldita"
+     },
+     {
+      "t": "Factchequeado"
+     }
+    ],
+    "hasI": true,
+    "when": "2018 → rebuilt 2025",
+    "ln": [
+     {
+      "t": "Product",
+      "url": "https://chequeado.com/chequeabot"
+     },
+     {
+      "t": "Code",
+      "url": "https://github.com/chequeado/chequeabot-legacy"
+     }
+    ],
+    "aw": [
+     {
+      "y": "2019",
+      "t": "Google.org AI Impact Challenge",
+      "url": "https://www.poynter.org/fact-checking/2019/these-fact-checkers-won-2-million-to-implement-ai-in-their-newsrooms/"
+     }
+    ],
+    "mx": [
+     {
+      "k": "Story",
+      "t": "Chequeado’s 2025 in review: the rebuilt suite of apps",
+      "url": "https://chequeado.com/2025inreview/"
+     },
+     {
+      "k": "Story",
+      "t": "Chequeado credits Chequeabot’s code to Mariano Falcón and me",
+      "url": "https://chequeado.com/queres-desgrabar-un-video-de-youtube-en-unos-segundos-usa-el-desgrabador-que-desarrollamos-en-chequeado/"
+     },
+     {
+      "k": "Story",
+      "t": "The world’s first live fact-check with automatic transcription",
+      "url": "https://chequeado.com/hicimos-el-primer-chequeo-en-vivo-del-mundo-con-transcripcion-automatica/"
+     },
+     {
+      "k": "Press",
+      "t": "Poynter: Chequeado teams up with citizens and robots",
+      "url": "https://www.poynter.org/fact-checking/2019/chequeado-is-teaming-up-with-citizens-and-robots-to-expand-the-fact-checking-universe/"
+     },
+     {
+      "k": "Story",
+      "t": "Chequeabot now checks podcasts",
+      "url": "https://chequeado.com/chequeabot-ahora-chequea-podcasts/"
+     }
+    ],
+    "hasLn": true,
+    "hasAw": true,
+    "hasMx": true
+   },
+   "lab": {
+    "hasAl": true,
+    "alLabel": "With",
+    "al": [
+     {
+      "t": "IFCN"
+     },
+     {
+      "t": "La Silla Vacía"
+     }
+    ],
+    "hasI": false,
+    "when": "2024 → 2025",
+    "ln": [],
+    "aw": [],
+    "mx": [
+     {
+      "k": "Research",
+      "t": "Drafting stories from long documents with generative AI",
+      "url": "https://chequeado.com/aprendizajes-sobre-el-potencial-de-la-ia-generativa-para-redactar-borradores-de-notas-en-base-a-documentos-extensos/"
+     },
+     {
+      "k": "Story",
+      "t": "How fact-checkers can make the most of generative AI",
+      "url": "https://chequeado.com/como-los-chequeadores-podemos-aprovechar-el-impulso-de-la-inteligencia-artificial-generativa/"
+     },
+     {
+      "k": "Training",
+      "t": "AI resources and training for La Silla Vacía’s newsroom",
+      "url": "https://www.lasillavacia.com/sobre-nosotros/laboratorio-de-inteligencia-artificial/lista-de-recursos-para-redacciones-que-quieren-empezar-a-usar-ia/"
+     },
+     {
+      "k": "Press",
+      "t": "Laboratorio de Periodismo: when to (really) add an AI lab to a newsroom",
+      "url": "https://laboratoriodeperiodismo.org/cuando-es-importante-de-verdad-sumar-un-laboratorio-de-inteligencia-artificial-en-una-redaccion/"
+     }
+    ],
+    "hasLn": false,
+    "hasAw": false,
+    "hasMx": true
+   },
+   "bot": {
+    "hasAl": true,
+    "alLabel": "Team",
+    "al": [
+     {
+      "t": "Ignacio Ferreiro"
+     },
+     {
+      "t": "Dolores Pujol"
+     }
+    ],
+    "hasI": false,
+    "when": "",
+    "ln": [
+     {
+      "t": "Code",
+      "url": "https://github.com/chequeado/botletin-oficial"
+     }
+    ],
+    "aw": [
+     {
+      "y": "2024",
+      "t": "Media Party Hackathon",
+      "url": "https://chequeado.com/especial2024/index.html"
+     }
+    ],
+    "mx": [
+     {
+      "k": "Press",
+      "t": "La Opinión Austral: the Media Party 2024 hackathon winners",
+      "url": "https://laopinionaustral.com.ar/argentina/ganadores-del-hackaton-de-la-media-party-2024-anti-clickbait-botletin-y-chessbot-455616.html"
+     },
+     {
+      "k": "Story",
+      "t": "Chequeado’s 2024 review",
+      "url": "https://chequeado.com/especial2024/index.html"
+     }
+    ],
+    "hasLn": true,
+    "hasAw": true,
+    "hasMx": true
+   },
+   "mon": {
+    "hasAl": true,
+    "alLabel": "With",
+    "al": [
+     {
+      "t": "Factchequeado"
+     },
+     {
+      "t": "NYU AI & Local News Challenge"
+     }
+    ],
+    "hasI": true,
+    "when": "",
+    "ln": [
+     {
+      "t": "Demo Day",
+      "url": "https://engineering.nyu.edu/events/2023/06/21/ai-local-news-challenge-demo-day"
+     }
+    ],
+    "aw": [
+     {
+      "y": "2023",
+      "t": "NYU AI & Local News Challenge",
+      "url": "https://engineering.nyu.edu/news/factchequeado-ai-local-news-challenge-cohort-ii"
+     }
+    ],
+    "mx": [],
+    "hasLn": true,
+    "hasAw": true,
+    "hasMx": false
+   },
+   "y24": [
+    {
+     "k": "Talk",
+     "t": "LatamChequea 2024: how we use technology to fight disinformation (lightning talk)",
+     "url": "https://chequeado.com/latamchequea2024/index.html"
+    },
+    {
+     "k": "Workshop",
+     "t": "LatamChequea Innovation: building tools together with AI",
+     "url": "https://chequeado.com/latamchequea2024/index.html"
+    }
+   ]
+  },
+  "cLab": {
+   "name": "AI Lab",
+   "one": "A lab that tested generative AI on real newsroom tasks and published what worked and what did not, so other newsrooms could skip the trial and error.",
+   "i": "A practical guide with IFCN for fact-checking newsrooms across the region, and AI training for partner newsrooms such as La Silla Vacía."
+  },
+  "alsoYear": "Also that year",
+  "wip": "Work in progress",
+  "moreWork": "More projects",
+  "alsoLabel": "Talks & workshops",
+  "resTitle": "Research & guides",
+  "moreDetails": "More details",
+  "cRv": {
+   "alt": "Puente journalist inbox: escalated questions and a draft that failed validation",
+   "one": "Open-source AI infrastructure that lets local newsrooms answer their community’s questions on WhatsApp, web chat and social media with their own verified reporting. Small, specialized models decide what can be answered automatically and send sensitive questions, like immigration, to a journalist.",
+   "p": "Communities ask newsrooms the same urgent questions every day, and general-purpose chatbots can drift from their sources on sensitive topics.",
+   "c": "Designed and built a working prototype on small models that run on modest GPUs: one classifies every message and checks every draft against the articles it cites, and journalists’ answers feed back into the knowledge base.",
+   "i": "A working, Apache-licensed prototype for Spanish-language newsrooms serving Latino communities in the U.S. Personal data is stripped, conversations expire after a week, and anyone can delete theirs."
+  },
+  "cIa": {
+   "name": "IA Impulsa",
+   "one": "A program backed by the Patrick J. McGovern Foundation that helps Spanish-language newsrooms in the U.S. and Puerto Rico adopt AI on their own terms: tools, workflows and their own AI-use policies.",
+   "i": ""
+  },
+  "method": {
+   "label": "Method",
+   "steps": [
+    {
+     "n": "1",
+     "h": "Start from a real problem",
+     "d": "Something an organization struggles with every day, worked on with the people who face it.",
+     "more": true
+    },
+    {
+     "n": "2",
+     "h": "Build it together",
+     "d": "Prototype and test in real work with partner organizations, in their languages and workflows.",
+     "more": true
+    },
+    {
+     "n": "3",
+     "h": "Grow it collaboratively",
+     "d": "As more organizations join, the tool and what we learn grow with them across the network.",
+     "more": false
+    }
+   ]
+  },
+  "stats2": [
+   {
+    "n": "11",
+    "l": "tools and programs since 2018"
+   },
+   {
+    "n": "~1M",
+    "l": "people a year use Desgrabador"
+   },
+   {
+    "n": "13",
+    "l": "newsrooms run the AI assistant"
+   },
+   {
+    "n": "7",
+    "l": "countries where Chequeabot is used"
+   }
+  ],
+  "prLabel": "Principles",
+  "hl": {
+   "guide": {
+    "k": "Guide · Chequeado & IFCN · 2025",
+    "t": "Generative AI in fact-checking newsrooms: a practical guide",
+    "d": "Co-coordinated with the AI Lab: nine months of tests on real newsroom tasks, with what worked and what did not.",
+    "url": "https://chequeado.com/wp-content/uploads/2025/02/Guia-LAB-IFCN.pdf"
+   },
+   "paper": {
+    "k": "Research · IEEE SCCC 2023",
+    "t": "Towards Automated Fact-Checking: detecting checkable statements in Spanish",
+    "d": "Saralegui & Tommasel. Peer-reviewed paper from my engineering thesis, the research behind Chequeabot’s claim detection.",
+    "url": "https://researchr.org/publication/SaraleguiT23"
+   }
+  },
+  "tlProj": "Projects",
+  "tlAward": "Awards & programs",
+  "timeline": [
+   {
+    "y": "2018",
+    "items": [
+     {
+      "n": "Chequeabot",
+      "href": "#p-chq",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     }
+    ]
+   },
+   {
+    "y": "2019",
+    "items": [
+     {
+      "n": "Desgrabador",
+      "href": "#p-des",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Google.org AI Impact Challenge",
+      "href": "https://www.poynter.org/fact-checking/2019/these-fact-checkers-won-2-million-to-implement-ai-in-their-newsrooms/",
+      "c": "#55575E",
+      "w": "500",
+      "r": "2px",
+      "dot": "#C2410C"
+     }
+    ]
+   },
+   {
+    "y": "2020",
+    "items": [
+     {
+      "n": "Chequeabot drives half of political fact-checks",
+      "href": "#p-chq",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     }
+    ]
+   },
+   {
+    "y": "2021",
+    "items": [
+     {
+      "n": "Thesis on detecting checkable claims",
+      "href": "https://researchr.org/publication/SaraleguiT23",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     }
+    ]
+   },
+   {
+    "y": "2023",
+    "items": [
+     {
+      "n": "Monitoreo",
+      "href": "#p-mon",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "NYU AI & Local News Challenge",
+      "href": "https://engineering.nyu.edu/news/factchequeado-ai-local-news-challenge-cohort-ii",
+      "c": "#55575E",
+      "w": "500",
+      "r": "2px",
+      "dot": "#C2410C"
+     }
+    ]
+   },
+   {
+    "y": "2024",
+    "items": [
+     {
+      "n": "AI Lab",
+      "href": "#p-lab",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "AI newsroom assistant",
+      "href": "#p-asi",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Botletín Oficial",
+      "href": "#p-bot",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Media Party hackathon, 1st prize",
+      "href": "https://chequeado.com/especial2024/index.html",
+      "c": "#55575E",
+      "w": "500",
+      "r": "2px",
+      "dot": "#C2410C"
+     }
+    ]
+   },
+   {
+    "y": "2026",
+    "items": [
+     {
+      "n": "Datilia",
+      "href": "#p-dat",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Nunchi",
+      "href": "#p-nun",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Puente (WIP)",
+      "href": "#p-rv",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Regional disinformation trends",
+      "href": "#p-pan",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "AI for Latino-serving newsrooms",
+      "href": "#p-ia",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "DATA360 Global Challenge, winner",
+      "href": "https://chequeado.com/datilia-convierte-una-frase-que-circula-en-un-grafico-que-la-explica-y-encima-se-gano-un-premio/",
+      "c": "#55575E",
+      "w": "500",
+      "r": "2px",
+      "dot": "#C2410C"
+     },
+     {
+      "n": "IPI Global AI Accelerator",
+      "href": "https://ipi.media/meet-15-media-in-ipis-first-global-ai-accelerator-2026-cohort/",
+      "c": "#55575E",
+      "w": "500",
+      "r": "2px",
+      "dot": "#C2410C"
+     }
+    ]
+   }
+  ],
+  "howTitle": "Building together",
+  "howSub": "The method and the principles behind every project.",
+  "principles": [
+   {
+    "h": "With communities, not for them",
+    "d": "Every tool starts from a concrete problem of the people who will use it."
+   },
+   {
+    "h": "Sovereignty through cooperation",
+    "d": "Shared infrastructure gives small organizations autonomy they could not build alone."
+   },
+   {
+    "h": "Open and shareable",
+    "d": "Whenever possible, code, prompts and lessons are published so others can reuse and improve them."
+   },
+   {
+    "h": "Responsible by default",
+    "d": "Human review, privacy and clear AI-use policies from day one, including helping the organizations I work with write their own."
+   },
+   {
+    "h": "Built to last",
+    "d": "Designed for maintenance, documentation and sustainability, so tools keep serving after the project ends."
+   }
+  ],
+  "inPractice": "In practice",
+  "togTitle": "Built with newsrooms",
+  "togSub": "The people who will use and maintain a tool take part from the first conversation to the day it becomes theirs.",
+  "steps": [
+   {
+    "h": "Listen in the newsroom",
+    "d": "Start from real workflows, sitting with editors and reporters."
+   },
+   {
+    "h": "Co-design the block",
+    "d": "Prototype with partner newsrooms, in their languages and rules."
+   },
+   {
+    "h": "Test in daily work",
+    "d": "Pilot in real production and adjust with the people using it."
+   },
+   {
+    "h": "Open it and hand it over",
+    "d": "Release documented components others can adapt and maintain."
+   }
+  ],
+  "evTitle": "Where this has happened",
+  "evidence": [
+   {
+    "text": "Assistant co-developed with La Silla Vacía (Colombia), Comprova (Brazil) and Factchequeado (U.S.)",
+    "url": "https://github.com/chequeado/asistente-ia-plugin"
+   },
+   {
+    "text": "Chequeabot adopted by fact-checkers in 7 countries, including Verificat in Catalonia",
+    "url": "https://chequeado.com/chequeabot"
+   },
+   {
+    "text": "AI training for La Silla Vacía’s newsroom, funded by IFCN’s GROW programme",
+    "url": "https://www.lasillavacia.com/sobre-nosotros/laboratorio-de-inteligencia-artificial/lista-de-recursos-para-redacciones-que-quieren-empezar-a-usar-ia/"
+   },
+   {
+    "text": "Innovation work with the LatamChequea network of fact-checkers",
+    "url": "https://latamchequea.com/innovacion"
+   }
+  ],
+  "jTitle": "Building AI for journalism since 2018",
+  "jSub": "Long before generative AI went mainstream.",
+  "miles": [
+   {
+    "y": "2018",
+    "h": "Joined Chequeado",
+    "d": "Co-built the workaround behind what Chequeado called the world’s first live fact-check with automatic transcription.",
+    "u": "https://chequeado.com/hicimos-el-primer-chequeo-en-vivo-del-mundo-con-transcripcion-automatica/"
+   },
+   {
+    "y": "2019",
+    "h": "Open by default",
+    "d": "Desgrabador goes public, and I lead engineering for the Spanish-language work stream of the Google.org AI Impact Challenge.",
+    "u": "https://www.poynter.org/fact-checking/2019/these-fact-checkers-won-2-million-to-implement-ai-in-their-newsrooms/"
+   },
+   {
+    "y": "2021",
+    "h": "Research",
+    "d": "My thesis on detecting checkable claims in Spanish, later published at IEEE SCCC 2023.",
+    "u": "https://researchr.org/publication/SaraleguiT23"
+   },
+   {
+    "y": "2023",
+    "h": "Across borders",
+    "d": "Chequeabot is used in 7 countries, and I lead the Monitoreo team in the NYU AI & Local News Challenge.",
+    "u": "https://chequeado.com/chequeabot"
+   },
+   {
+    "y": "2024",
+    "h": "AI Lab",
+    "d": "Chequeado’s AI Lab, a talk and a workshop at LatamChequea, and first prize at the Media Party hackathon.",
+    "u": "https://chequeado.com/especial2024/index.html"
+   },
+   {
+    "y": "2026",
+    "h": "Infrastructure",
+    "d": "CTO at Factchequeado. Datilia wins DATA360 and Nunchi debuts at Media Party.",
+    "u": "https://www.lanacion.com.ar/economia/IA/volumen-y-velocidad-no-implican-calidad-la-nacion-clarin-e-infobae-debatieron-en-la-media-party-2026-nid30102026/"
+   }
+  ],
+  "osTitle": "Open source & research",
+  "repos": [
+   {
+    "name": "chequeado/asistente-ia-plugin",
+    "d": "The open-source AI newsroom assistant, a Chrome extension.",
+    "role": "Lead developer",
+    "url": "https://github.com/chequeado/asistente-ia-plugin"
+   },
+   {
+    "name": "chequeado/datilia",
+    "d": "AI agent that checks statistical claims against World Bank Data360.",
+    "role": "Lead developer",
+    "url": "https://github.com/chequeado/datilia"
+   },
+   {
+    "name": "chequeado/chequeabot-legacy",
+    "d": "Chequeabot’s first open-source modules, including claim detection.",
+    "role": "Core contributor",
+    "url": "https://github.com/chequeado/chequeabot-legacy"
+   },
+   {
+    "name": "chequeado/desgrabador",
+    "d": "The first public version of Desgrabador (2019).",
+    "role": "Author",
+    "url": "https://github.com/chequeado/desgrabador"
+   },
+   {
+    "name": "chequeado/desgrabador-new-back",
+    "d": "Back end of the 2025 Desgrabador relaunch.",
+    "role": "Contributor",
+    "url": "https://github.com/chequeado/desgrabador-new-back"
+   },
+   {
+    "name": "chequeado/botletin-oficial",
+    "d": "Scrapes and summarises Argentina’s Official Gazette with AI.",
+    "role": "Contributor",
+    "url": "https://github.com/chequeado/botletin-oficial"
+   },
+   {
+    "name": "deteccion-automatica-de-frases-chequeables",
+    "d": "Code for my thesis on detecting checkable claims in Spanish.",
+    "role": "Author",
+    "url": "https://github.com/joacosaralegui/deteccion-automatica-de-frases-chequeables"
+   }
+  ],
+  "paperTag": "Peer-reviewed paper",
+  "recTitle": "Recognition",
+  "awards": [
+   {
+    "y": "2026",
+    "t": "DATA360 Global Challenge",
+    "url": "https://chequeado.com/datilia-convierte-una-frase-que-circula-en-un-grafico-que-la-explica-y-encima-se-gano-un-premio/"
+   },
+   {
+    "y": "2026",
+    "t": "IPI Global AI Accelerator",
+    "url": "https://ipi.media/meet-15-media-in-ipis-first-global-ai-accelerator-2026-cohort/"
+   },
+   {
+    "y": "2026",
+    "t": "News Product Management Certification",
+    "url": "https://newsproduct.org/news-product-management-certification"
+   },
+   {
+    "y": "2024",
+    "t": "JournalismAI Innovation Challenge",
+    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+   },
+   {
+    "y": "2024",
+    "t": "Media Party Hackathon",
+    "url": "https://chequeado.com/especial2024/index.html"
+   },
+   {
+    "y": "2023",
+    "t": "NYU AI & Local News Challenge",
+    "url": "https://engineering.nyu.edu/news/factchequeado-ai-local-news-challenge-cohort-ii"
+   },
+   {
+    "y": "2019",
+    "t": "Google.org AI Impact Challenge",
+    "url": "https://www.poynter.org/fact-checking/2019/these-fact-checkers-won-2-million-to-implement-ai-in-their-newsrooms/"
+   }
+  ],
+  "wrTitle": "In the media",
+  "writing": [
+   {
+    "m": "SIP · 2026",
+    "t": "Beyond experimentation: Nunchi as an example of integrating AI with audiences",
+    "url": "https://www.sipiapa.org/mas-alla-del-experimento-como-integrar-la-ia-y-reconectar-las-audiencias-n1301568"
+   },
+   {
+    "m": "La Nación · Media Party 2026",
+    "t": "Chequeado presents Datilia and Nunchi",
+    "url": "https://www.lanacion.com.ar/economia/IA/volumen-y-velocidad-no-implican-calidad-la-nacion-clarin-e-infobae-debatieron-en-la-media-party-2026-nid30102026/"
+   },
+   {
+    "m": "Laboratorio de Periodismo · 2026",
+    "t": "From internal tool to sustainability: the Desgrabador story",
+    "url": "https://laboratoriodeperiodismo.org/de-herramienta-interna-a-recurso-para-la-sustentabilidad-el-camino-del-desgrabador-de-chequeado/"
+   },
+   {
+    "m": "LatAm Journalism Review",
+    "t": "News outlets that built AI tools are turning them into businesses",
+    "url": "https://latamjournalismreview.org/articles/these-news-outlets-built-ai-tools-to-solve-newsroom-problems-now-theyre-turning-them-into-businesses/"
+   },
+   {
+    "m": "La Opinión Austral · 2024",
+    "t": "Media Party 2024 hackathon winners: Botletín Oficial among them",
+    "url": "https://laopinionaustral.com.ar/argentina/ganadores-del-hackaton-de-la-media-party-2024-anti-clickbait-botletin-y-chessbot-455616.html"
+   },
+   {
+    "m": "JournalismAI · 2024",
+    "t": "Building AI accessibility for fact-checkers",
+    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+   },
+   {
+    "m": "Talk · LatamChequea 2024",
+    "t": "How we are using technology to fight disinformation (lightning talk)",
+    "url": "https://chequeado.com/latamchequea2024/index.html"
+   },
+   {
+    "m": "Laboratorio de Periodismo · 2024",
+    "t": "When to (really) add an AI lab to a newsroom",
+    "url": "https://laboratoriodeperiodismo.org/cuando-es-importante-de-verdad-sumar-un-laboratorio-de-inteligencia-artificial-en-una-redaccion/"
+   }
+  ],
+  "research": [
+   {
+    "m": "Chequeado & IFCN · 2025",
+    "t": "Generative AI in fact-checking newsrooms: a practical guide (co-coordinator)",
+    "url": "https://chequeado.com/wp-content/uploads/2025/02/Guia-LAB-IFCN.pdf"
+   },
+   {
+    "m": "Chequeado AI Lab · 2024",
+    "t": "Drafting stories from long documents with generative AI",
+    "url": "https://chequeado.com/aprendizajes-sobre-el-potencial-de-la-ia-generativa-para-redactar-borradores-de-notas-en-base-a-documentos-extensos/"
+   },
+   {
+    "m": "Chequeado · 2024",
+    "t": "How fact-checkers can make the most of generative AI",
+    "url": "https://chequeado.com/como-los-chequeadores-podemos-aprovechar-el-impulso-de-la-inteligencia-artificial-generativa/"
+   }
+  ],
+  "cvSub": "Experience and education",
+  "roles": [
+   {
+    "title": "Chief Technology Officer",
+    "org": "Factchequeado",
+    "when": "2026 – present",
+    "bullets": [
+     {
+      "text": "Lead technology for a network of more than 145 local media outlets, community organizations and creators serving Latino communities."
+     },
+     {
+      "text": "Leading the overhaul of Factchequeado’s technology infrastructure and overseeing its external development projects."
+     }
+    ]
+   },
+   {
+    "title": "Head of Product and AI",
+    "org": "Chequeado",
+    "when": "2023 – 2026",
+    "bullets": [
+     {
+      "text": "Led Chequeabot for more than five years and rebuilt it end to end."
+     },
+     {
+      "text": "Created and reinvented Desgrabador: about one million people a year, with paid plans that help fund Chequeado’s journalism."
+     },
+     {
+      "text": "Turned my News Product Alliance capstone into the AI assistant now running in 13 newsrooms."
+     },
+     {
+      "text": "Led Chequeado’s AI Lab, co-built Datilia and led the Monitoreo team for Factchequeado."
+     },
+     {
+      "text": "Led Chequeado’s team to first prize at the Media Party 2024 hackathon with Botletín Oficial."
+     }
+    ]
+   },
+   {
+    "title": "Full-stack and AI engineer",
+    "org": "Chequeado",
+    "when": "2018 – 2022",
+    "bullets": [
+     {
+      "text": "Wrote the first version of Desgrabador and opened it to the public."
+     },
+     {
+      "text": "Served as lead engineer on the Spanish-language work stream of the Google.org AI Impact Challenge project."
+     },
+     {
+      "text": "Built and ran Chequeado’s web apps and cloud infrastructure; mentored junior engineers."
+     }
+    ]
+   }
+  ],
+  "eduTitle": "Education",
+  "edu": [
+   {
+    "text": "News Product Management Certification — News Product Alliance with the Craig Newmark Graduate School of Journalism, CUNY"
+   },
+   {
+    "text": "Systems Engineering — UNICEN, Argentina (2021). Thesis on automating fact-checking, published at IEEE SCCC 2023"
+   },
+   {
+    "text": "Spanish (native) · English (professional)"
+   }
+  ],
+  "ctTitle": "Building shared technology for public-interest information? Let’s talk.",
+  "ctPlace": "Buenos Aires · Spanish & English",
+  "aboutLabel": "About me",
+  "moreInfo": "More info",
+  "prev": "Previous",
+  "next": "Next"
+ },
+ "ES": {
+  "navLabel": "Principal",
+  "nav": [
+   {
+    "href": "#mission",
+    "label": "Misión"
+   },
+   {
+    "href": "#work",
+    "label": "Proyectos"
+   },
+   {
+    "href": "#cv",
+    "label": "CV"
+   },
+   {
+    "href": "#contact",
+    "label": "Contacto"
+   }
+  ],
+  "role": "Ingeniero y líder de producto",
+  "h1a": "Tecnología para potenciar ",
+  "h1mark": "a la gente en la que confiamos",
+  "h1b": ".",
+  "lead": "Hace años ayudo a periodistas, chequeadores, creadores y organizaciones comunitarias a poner la tecnología al servicio de sus comunidades. Lideré los equipos, las alianzas y las herramientas abiertas que les permiten adoptar la IA en sus propios términos. Ahora estoy reuniendo esas herramientas en una plataforma abierta, para que cualquier medio chico pueda usar IA de forma segura al servicio de su comunidad.",
+  "since": "Desde 2018, mucho antes de que la IA generativa llegara a todos lados, construyo tecnología para el periodismo de interés público, siempre en alianza: empezar chico con una redacción, y después abrir y expandir lo que funciona.",
+  "reach": "Herramientas que usan chequeadores, redacciones y creadores desde Argentina hasta Estados Unidos, y cerca de un millón de personas al año.",
+  "ctaWork": "Ver proyectos",
+  "ctaContact": "Escribime",
+  "impactLabel": "Impacto",
+  "stats": [
+   {
+    "n": "~1M",
+    "l": "personas al año usan el Desgrabador"
+   },
+   {
+    "n": "64",
+    "l": "medios y organizaciones apoyados por Chequeabot"
+   },
+   {
+    "n": "7",
+    "l": "países donde se usa Chequeabot"
+   },
+   {
+    "n": "13",
+    "l": "redacciones usan el asistente de IA abierto"
+   },
+   {
+    "n": "2018",
+    "l": "construyendo IA para el periodismo"
+   }
+  ],
+  "missionLabel": "Mi misión",
+  "missionQ": "Los medios más cercanos a sus comunidades deberían tener las mejores herramientas.",
+  "mission": [
+   {
+    "text": "La IA hizo que construir software sea más barato que nunca. Lo que sigue escaseando es la experiencia para que encaje en el trabajo de un medio y en su comunidad. Los medios grandes pueden contratarla. Los chicos, no."
+   },
+   {
+    "text": "Eso es lo que aporta mi equipo. Construimos herramientas junto a quienes las usan y las reunimos en una plataforma abierta, donde cada medio toma lo que necesita, mantiene el control de sus datos y comparte sus avances con todos."
+   }
+  ],
+  "workTitle": "Proyectos",
+  "workSub": "Soluciones abiertas y colaborativas, construidas con las personas y organizaciones que mantienen informadas a sus comunidades, que crecieron de un primer prototipo a herramientas que se usan en toda la región.",
+  "kProblem": "El problema",
+  "kContrib": "El enfoque",
+  "kImpact": "Qué cambió",
+  "lProduct": "Producto",
+  "lCode": "Código",
+  "lStory": "Nota",
+  "lCase": "Caso",
+  "lDemo": "Demo",
+  "lSource": "Fuente",
+  "cDes": {
+   "kind": "· herramienta de transcripción",
+   "sum": "Escribí la primera versión en 2019 para ahorrarles a periodistas horas de desgrabación manual y la abrí a todo el mundo. En 2025 lideré su relanzamiento con IA y planes solidarios: lo que empezó como una herramienta interna se volvió una fuente de ingresos que ayuda a sostener una redacción de chequeo independiente.",
+   "role": "Creador · líder de producto",
+   "one": "La usan cerca de un millón de personas al año, es gratuita para cualquiera y sus planes solidarios hoy ayudan a financiar el periodismo que la creó. Escribí la primera versión en 2019 y la abrí a todo el mundo; en 2025 lideré su relanzamiento con IA, y una herramienta interna se volvió una fuente de ingresos que ayuda a sostener el chequeo independiente.",
+   "p": "Periodistas pierden horas desgrabando a mano, tiempo que los equipos chicos no tienen.",
+   "c": "Escribí la primera versión en 2019, la abrí al público y lideré su relanzamiento con IA y planes solidarios en 2025.",
+   "i": "Cerca de un millón de personas al año lo usan, y una herramienta interna se volvió fuente de ingresos para una redacción de chequeo."
+  },
+  "cChq": {
+   "sum": "Encontrar a mano frases para chequear en decenas de medios y debates en vivo es lento. Me sumé en 2018 al equipo de Chequeabot, lo lideré por más de cinco años y lo reconstruí entero. Lo usan chequeadores de 7 países, y en 2020 la mitad de los chequeos a dirigentes de la redacción salió de frases que encontró.",
+   "role": "Desarrollador desde 2018 · líder por más de 5 años",
+   "one": "Una plataforma de IA que detecta frases chequeables, encuentra chequeos previos y transcribe eventos en vivo. Me sumé al equipo en 2018, la lideré por más de cinco años y en 2025 la reconstruimos como una suite de aplicaciones que usan chequeadores de toda América Latina.",
+   "p": "Encontrar a mano frases para chequear en decenas de medios, discursos y debates es lento y queda sesgado hacia la capital.",
+   "c": "Me sumé en 2018 al pequeño equipo que la desarrollaba, después la lideré por más de cinco años y rehíce entera la plataforma actual.",
+   "i": "Se usa en 7 países. En 2020, la mitad de los chequeos a dirigentes de la redacción salió de frases que encontró."
+  },
+  "cAsi": {
+   "sum": "Las redacciones chicas reinventaban cada una por su lado los mismos prompts de IA. Convertí mi proyecto final del News Product Alliance en una herramienta abierta que cualquier redacción puede adaptar, con el aporte de La Silla Vacía, Comprova y Factchequeado. Hoy funciona en 13 redacciones de América Latina y EE.UU., con una base de prompts compartida en tres idiomas.",
+   "name": "Asistente IA",
+   "role": "Líder de producto e ingeniería",
+   "one": "Una extensión de Chrome de código abierto que lleva tareas de IA a cualquier página o documento, desde corregir notas hasta encontrar frases chequeables. Nació como mi proyecto final del News Product Alliance, tomó forma con La Silla Vacía, Comprova y Factchequeado, y hoy funciona en 13 redacciones con una base de prompts compartida en tres idiomas.",
+   "p": "Las redacciones chicas experimentaban con IA cada una por su lado, reinventando los mismos prompts y flujos.",
+   "c": "Lo diseñé como mi proyecto final del News Product Alliance y le di forma con La Silla Vacía, Comprova y Factchequeado, que lo probaron en sus redacciones y aportaron prompts. Cualquier redacción puede editar tareas, crear nuevas y compartirlas en dos clics, con su propia clave de OpenAI.",
+   "i": "Funciona en 13 redacciones de América Latina y EE.UU., con una base regional de prompts compartida en español, portugués e inglés. Con cuatro fondos, entre ellos JournalismAI."
+  },
+  "cDat": {
+   "role": "Co-desarrollador",
+   "one": "Un agente de IA que encuentra las afirmaciones estadísticas de una nota, las contrasta con los datos abiertos de Data360 del Banco Mundial y devuelve una explicación breve con un gráfico, para darle al lector el contexto que una cifra viral deja afuera.",
+   "p": "Las frases con números circulan rápido y sin el contexto para evaluarlas.",
+   "c": "Co-construí el prototipo: un agente de IA que detecta afirmaciones estadísticas y las contrasta con Data360 del Banco Mundial a través de su servidor MCP abierto.",
+   "i": "Ganó el DATA360 Global Challenge del Banco Mundial y Media Party, entre más de 30 proyectos."
+  },
+  "cMon": {
+   "role": "Líder del equipo",
+   "one": "Ordena publicaciones de seis plataformas para que un equipo chico detecte desinformación en español en EE.UU.",
+   "p": "La desinformación dirigida a latinos circula por YouTube, TikTok, X, Telegram, Instagram y Facebook más rápido de lo que nadie puede revisar.",
+   "c": "Lideré el equipo en el NYU AI & Local News Challenge, ordenando contenido con agrupamiento por temas, embeddings y el feedback de la redacción.",
+   "i": "Su primera versión se puso a prueba en la redacción de Factchequeado."
+  },
+  "lDoc": "Cómo lo construimos",
+  "cNun": {
+   "sum": "Los comentarios son una de las pocas vías directas entre una redacción y su comunidad, pero nadie puede leer miles por semana. Diseñé y construí agentes de IA que los ordenan por sentimiento e intención y les mandan a los editores un resumen dos veces por día con temas recurrentes y preguntas abiertas, para que la redacción responda lo que su audiencia realmente pregunta.",
+   "role": "Ingeniero principal y diseñador",
+   "one": "Una herramienta de IA que ayuda a las redacciones a reconectar con sus comunidades. Los comentarios son una de las pocas vías directas entre una redacción y su audiencia, pero nadie puede leer miles por semana: diseñé y construí un sistema que los analiza periódicamente y genera información precisa y accionable para la redacción.",
+   "p": "Los comentarios son una de las pocas vías directas entre una redacción y su comunidad. Con miles por semana en distintas plataformas, nadie puede leerlos todos y hay preguntas reales que quedan sin respuesta.",
+   "c": "Diseñé y construí los agentes de IA que ordenan los comentarios por sentimiento e intención, incluso con humor e ironía, y los priorizan y resumen para los editores, que deciden qué responder y cómo.",
+   "i": "Dos veces por día, la redacción recibe en Slack un resumen con los temas recurrentes y las preguntas abiertas de su audiencia. Desarrollado en el Global AI Accelerator de IPI, presentado en Media Party 2026 y citado por la Sociedad Interamericana de Prensa como una forma de reconectar con las audiencias."
+  },
+  "cPan": {
+   "name": "Tendencias regionales de desinformación",
+   "role": "Hecho con el equipo de Innovación y Producto",
+   "one": "Una mirada compartida sobre la desinformación en América Latina: reúne los chequeos que ya publican las organizaciones de la red LatamChequea, los clasifica con IA bajo revisión humana y muestra las narrativas que se repiten entre países para que los chequeadores las vean venir.",
+   "p": "Cada chequeador ve su propio país. Sin datos compartidos es difícil detectar las narrativas que cruzan fronteras.",
+   "c": "Recolecta chequeos publicados, los clasifica con un modelo de lenguaje y ofrece un asistente para explorar narrativas y eventos. Una persona aprueba todo lo que propone la IA.",
+   "i": "Lo alimentan cinco organizaciones de Argentina, Brasil, Chile, Colombia y México, pensado para la red LatamChequea de 47 organizaciones."
+  },
+  "moreTitle": "Más proyectos",
+  "lRelaunch": "El relanzamiento 2025",
+  "cBot": {
+   "role": "Líder del proyecto · con Ignacio Ferreiro y Dolores Pujol",
+   "one": "Un bot de IA que estructura, ordena y resume el Boletín Oficial de Argentina para que cualquiera pueda seguir lo que publica el gobierno.",
+   "c": "Lideré al equipo, con Ignacio Ferreiro y Dolores Pujol, en la hackatón de Media Party, desde la idea hasta un prototipo funcionando.",
+   "i": "Primer premio en la hackatón de Media Party 2024, junto a Ignacio Ferreiro y Dolores Pujol, y apoyo para seguir desarrollándolo."
+  },
+  "tl": {
+   "y25": [
+    {
+     "k": "Charla",
+     "t": "FITS Bogotá 2025: tecnología para el ejercicio digital de una ciudadanía crítica",
+     "url": "https://www.linkedin.com/in/joacosaralegui/recent-activity/all/"
+    }
+   ],
+   "y23": [
+    {
+     "k": "Charla",
+     "t": "FITS 2023: “Tecnología y comunidad: la innovación frente a la desinformación” (charla relámpago)",
+     "url": "https://www.fits.ong/industriasculturales"
+    }
+   ],
+   "rv": {
+    "when": "En curso",
+    "hasI": true,
+    "hasAl": true,
+    "alLabel": "Pensado para",
+    "al": [
+     {
+      "t": "Medios locales en español (EE.UU.)"
+     },
+     {
+      "t": "Comunidades latinas"
+     }
+    ],
+    "ln": [
+     {
+      "t": "Código",
+      "url": "https://github.com/factchequeado-com/puente-scaling-trust"
+     }
+    ],
+    "hasLn": true,
+    "aw": [],
+    "hasAw": false,
+    "mx": [
+     {
+      "k": "Nota",
+      "t": "ChatMigrante, la experiencia en la que se basa",
+      "url": "https://factchequeado.com/press-releases/20250312/factchequeado-presenta-chatmigrante/"
+     }
+    ],
+    "hasMx": true
+   },
+   "ia": {
+    "when": "En curso",
+    "hasI": false,
+    "hasAl": true,
+    "alLabel": "Con 12 medios de EE.UU. y Puerto Rico, con el apoyo de",
+    "al": [
+     {
+      "t": "Patrick J. McGovern Foundation"
+     }
+    ],
+    "ln": [],
+    "hasLn": false,
+    "aw": [],
+    "hasAw": false,
+    "mx": [
+     {
+      "k": "Prensa",
+      "t": "Factchequeado y la Patrick J. McGovern Foundation se asocian para impulsar la IA para el bien en comunidades latinas",
+      "url": "https://iqlatino.org/factchequeado-and-the-patrick-j-mcgovern-foundation-partner-to-advance-ai-for-good-in-latino-communities/"
+     },
+     {
+      "k": "Nota",
+      "t": "Los 12 medios seleccionados para IA Impulsa",
+      "url": "https://factchequeado.com/institucional/20260120/12-news-organizations-selected-for-ia-impulsa-factchequeados-ai-acceleration-program-for-media-serving-latino-communities-in-the-united-states/"
+     }
+    ],
+    "hasMx": true
+   },
+   "nun": {
+    "hasAl": false,
+    "alLabel": "Desarrollado en",
+    "al": [
+     {
+      "t": "IPI Global AI Accelerator · 15 medios del mundo"
+     }
+    ],
+    "hasI": true,
+    "when": "",
+    "ln": [],
+    "aw": [
+     {
+      "y": "2026",
+      "t": "IPI Global AI Accelerator",
+      "url": "https://ipi.media/meet-15-media-in-ipis-first-global-ai-accelerator-2026-cohort/"
+     }
+    ],
+    "mx": [
+     {
+      "k": "Prensa",
+      "t": "SIP: Nunchi como ejemplo de IA integrada para reconectar con las audiencias",
+      "url": "https://www.sipiapa.org/mas-alla-del-experimento-como-integrar-la-ia-y-reconectar-las-audiencias-n1301568"
+     },
+     {
+      "k": "Charla",
+      "t": "Presentado en Media Party 2026, en La Nación",
+      "url": "https://www.lanacion.com.ar/economia/IA/volumen-y-velocidad-no-implican-calidad-la-nacion-clarin-e-infobae-debatieron-en-la-media-party-2026-nid30102026/"
+     },
+     {
+      "k": "Opinión",
+      "t": "La Prensa: IA, periodismo e innovación en los medios",
+      "url": "https://www.laprensani.com/2026/11/25/opinion/3816133-ia-periodismo-innovacion-medios"
+     }
+    ],
+    "hasLn": false,
+    "hasAw": true,
+    "hasMx": true
+   },
+   "dat": {
+    "hasAl": true,
+    "alLabel": "Con",
+    "al": [
+     {
+      "t": "Data360 del Banco Mundial"
+     },
+     {
+      "t": "Media Party"
+     }
+    ],
+    "hasI": false,
+    "when": "",
+    "ln": [
+     {
+      "t": "Demo",
+      "url": "https://datilia.chequeado.com"
+     },
+     {
+      "t": "Código",
+      "url": "https://github.com/chequeado/datilia"
+     }
+    ],
+    "aw": [
+     {
+      "y": "2026",
+      "t": "DATA360 Global Challenge",
+      "url": "https://chequeado.com/datilia-convierte-una-frase-que-circula-en-un-grafico-que-la-explica-y-encima-se-gano-un-premio/"
+     }
+    ],
+    "mx": [
+     {
+      "k": "Nota",
+      "t": "Datilia convierte una frase que circula en un gráfico que la explica",
+      "url": "https://chequeado.com/datilia-convierte-una-frase-que-circula-en-un-grafico-que-la-explica-y-encima-se-gano-un-premio/"
+     }
+    ],
+    "hasLn": true,
+    "hasAw": true,
+    "hasMx": true
+   },
+   "pan": {
+    "hasAl": true,
+    "alLabel": "Pensado para LatamChequea, con datos de",
+    "al": [
+     {
+      "t": "Chequeado"
+     },
+     {
+      "t": "Estadão Verifica"
+     },
+     {
+      "t": "Mala Espina"
+     },
+     {
+      "t": "La Silla Vacía"
+     },
+     {
+      "t": "Animal Político"
+     }
+    ],
+    "hasI": false,
+    "when": "",
+    "ln": [],
+    "aw": [],
+    "mx": [
+     {
+      "k": "Documento",
+      "t": "Cómo construimos el prototipo para LatamChequea",
+      "url": "https://latamchequea.com/wp-content/uploads/2026/12/Panel-Regional-de-Tendencias-de-Desinformacion-Como-construimos-el-prototipo-para-LatamChequea.pdf"
+     },
+     {
+      "k": "Red",
+      "t": "LatamChequea: innovación con la red",
+      "url": "https://latamchequea.com/innovacion"
+     }
+    ],
+    "hasLn": false,
+    "hasAw": false,
+    "hasMx": true
+   },
+   "des": {
+    "hasAl": true,
+    "alLabel": "Lo usan ~1M de personas al año",
+    "al": [
+     {
+      "t": "Periodistas"
+     },
+     {
+      "t": "Estudiantes"
+     },
+     {
+      "t": "Docentes"
+     },
+     {
+      "t": "Creadores de contenido"
+     }
+    ],
+    "hasI": true,
+    "when": "2019 → relanzado en 2025",
+    "ln": [
+     {
+      "t": "Producto",
+      "url": "https://chequeado.com/desgrabador"
+     },
+     {
+      "t": "Código",
+      "url": "https://github.com/chequeado/desgrabador"
+     }
+    ],
+    "aw": [],
+    "mx": [
+     {
+      "k": "Nota",
+      "t": "El relanzamiento 2025: IA, comunidad y sostenibilidad",
+      "url": "https://chequeado.com/desgrabador-con-ia-superpoder-para-transcribir-comunidad-para-sostener-periodismo-para-transformar/"
+     },
+     {
+      "k": "Prensa",
+      "t": "Laboratorio de Periodismo: de herramienta interna a recurso para la sostenibilidad",
+      "url": "https://laboratoriodeperiodismo.org/de-herramienta-interna-a-recurso-para-la-sustentabilidad-el-camino-del-desgrabador-de-chequeado/"
+     },
+     {
+      "k": "Prensa",
+      "t": "LatAm Journalism Review: medios que convierten sus herramientas de IA en negocios",
+      "url": "https://latamjournalismreview.org/articles/these-news-outlets-built-ai-tools-to-solve-newsroom-problems-now-theyre-turning-them-into-businesses/"
+     },
+     {
+      "k": "Nota",
+      "t": "2019: el primer Desgrabador público",
+      "url": "https://chequeado.com/queres-desgrabar-un-video-de-youtube-en-unos-segundos-usa-el-desgrabador-que-desarrollamos-en-chequeado/"
+     }
+    ],
+    "hasLn": true,
+    "hasAw": false,
+    "hasMx": true
+   },
+   "asi": {
+    "hasAl": true,
+    "alLabel": "En 13 redacciones, con el aporte de",
+    "al": [
+     {
+      "t": "La Silla Vacía"
+     },
+     {
+      "t": "Comprova"
+     },
+     {
+      "t": "Factchequeado"
+     }
+    ],
+    "hasI": true,
+    "when": "2024 → código abierto en 2025",
+    "ln": [
+     {
+      "t": "Código",
+      "url": "https://github.com/chequeado/asistente-ia-plugin"
+     },
+     {
+      "t": "Base regional de prompts",
+      "url": "https://github.com/chequeado/asistente-ia-plugin/wiki"
+     }
+    ],
+    "aw": [
+     {
+      "y": "2024",
+      "t": "JournalismAI Innovation Challenge",
+      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+     },
+     {
+      "y": "2026",
+      "t": "News Product Management Certification",
+      "url": "https://newsproduct.org/news-product-management-certification"
+     }
+    ],
+    "mx": [
+     {
+      "k": "Prensa",
+      "t": "JournalismAI: IA accesible para chequeadores",
+      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+     }
+    ],
+    "hasLn": true,
+    "hasAw": true,
+    "hasMx": true
+   },
+   "chq": {
+    "hasAl": true,
+    "alLabel": "Se usa en 7 países, entre otros",
+    "al": [
+     {
+      "t": "Verificat"
+     },
+     {
+      "t": "Maldita"
+     },
+     {
+      "t": "Factchequeado"
+     }
+    ],
+    "hasI": true,
+    "when": "2018 → reconstruido en 2025",
+    "ln": [
+     {
+      "t": "Producto",
+      "url": "https://chequeado.com/chequeabot"
+     },
+     {
+      "t": "Código",
+      "url": "https://github.com/chequeado/chequeabot-legacy"
+     }
+    ],
+    "aw": [
+     {
+      "y": "2019",
+      "t": "Google.org AI Impact Challenge",
+      "url": "https://www.poynter.org/fact-checking/2019/these-fact-checkers-won-2-million-to-implement-ai-in-their-newsrooms/"
+     }
+    ],
+    "mx": [
+     {
+      "k": "Nota",
+      "t": "Chequeado en 2025: la suite de aplicaciones renovada",
+      "url": "https://chequeado.com/especial2025/"
+     },
+     {
+      "k": "Nota",
+      "t": "Chequeado atribuye el código de Chequeabot a Mariano Falcón y a mí",
+      "url": "https://chequeado.com/queres-desgrabar-un-video-de-youtube-en-unos-segundos-usa-el-desgrabador-que-desarrollamos-en-chequeado/"
+     },
+     {
+      "k": "Nota",
+      "t": "El primer chequeo en vivo del mundo con transcripción automática",
+      "url": "https://chequeado.com/hicimos-el-primer-chequeo-en-vivo-del-mundo-con-transcripcion-automatica/"
+     },
+     {
+      "k": "Prensa",
+      "t": "Poynter: Chequeado suma ciudadanos y robots al chequeo",
+      "url": "https://www.poynter.org/fact-checking/2019/chequeado-is-teaming-up-with-citizens-and-robots-to-expand-the-fact-checking-universe/"
+     },
+     {
+      "k": "Nota",
+      "t": "Chequeabot ahora chequea podcasts",
+      "url": "https://chequeado.com/chequeabot-ahora-chequea-podcasts/"
+     }
+    ],
+    "hasLn": true,
+    "hasAw": true,
+    "hasMx": true
+   },
+   "lab": {
+    "hasAl": true,
+    "alLabel": "Con",
+    "al": [
+     {
+      "t": "IFCN"
+     },
+     {
+      "t": "La Silla Vacía"
+     }
+    ],
+    "hasI": false,
+    "when": "2024 → 2025",
+    "ln": [],
+    "aw": [],
+    "mx": [
+     {
+      "k": "Investigación",
+      "t": "Redactar borradores de notas a partir de documentos extensos con IA",
+      "url": "https://chequeado.com/aprendizajes-sobre-el-potencial-de-la-ia-generativa-para-redactar-borradores-de-notas-en-base-a-documentos-extensos/"
+     },
+     {
+      "k": "Nota",
+      "t": "Cómo los chequeadores podemos aprovechar la IA generativa",
+      "url": "https://chequeado.com/como-los-chequeadores-podemos-aprovechar-el-impulso-de-la-inteligencia-artificial-generativa/"
+     },
+     {
+      "k": "Capacitación",
+      "t": "Recursos y capacitación en IA para La Silla Vacía",
+      "url": "https://www.lasillavacia.com/sobre-nosotros/laboratorio-de-inteligencia-artificial/lista-de-recursos-para-redacciones-que-quieren-empezar-a-usar-ia/"
+     },
+     {
+      "k": "Prensa",
+      "t": "Laboratorio de Periodismo: cuándo sumar (de verdad) un laboratorio de IA",
+      "url": "https://laboratoriodeperiodismo.org/cuando-es-importante-de-verdad-sumar-un-laboratorio-de-inteligencia-artificial-en-una-redaccion/"
+     }
+    ],
+    "hasLn": false,
+    "hasAw": false,
+    "hasMx": true
+   },
+   "bot": {
+    "hasAl": true,
+    "alLabel": "Equipo",
+    "al": [
+     {
+      "t": "Ignacio Ferreiro"
+     },
+     {
+      "t": "Dolores Pujol"
+     }
+    ],
+    "hasI": false,
+    "when": "",
+    "ln": [
+     {
+      "t": "Código",
+      "url": "https://github.com/chequeado/botletin-oficial"
+     }
+    ],
+    "aw": [
+     {
+      "y": "2024",
+      "t": "Hackatón de Media Party",
+      "url": "https://chequeado.com/especial2024/index.html"
+     }
+    ],
+    "mx": [
+     {
+      "k": "Prensa",
+      "t": "La Opinión Austral: los ganadores de la hackatón de Media Party 2024",
+      "url": "https://laopinionaustral.com.ar/argentina/ganadores-del-hackaton-de-la-media-party-2024-anti-clickbait-botletin-y-chessbot-455616.html"
+     },
+     {
+      "k": "Nota",
+      "t": "El año 2024 de Chequeado",
+      "url": "https://chequeado.com/especial2024/index.html"
+     }
+    ],
+    "hasLn": true,
+    "hasAw": true,
+    "hasMx": true
+   },
+   "mon": {
+    "hasAl": true,
+    "alLabel": "Con",
+    "al": [
+     {
+      "t": "Factchequeado"
+     },
+     {
+      "t": "NYU AI & Local News Challenge"
+     }
+    ],
+    "hasI": true,
+    "when": "",
+    "ln": [
+     {
+      "t": "Demo Day",
+      "url": "https://engineering.nyu.edu/events/2023/06/21/ai-local-news-challenge-demo-day"
+     }
+    ],
+    "aw": [
+     {
+      "y": "2023",
+      "t": "NYU AI & Local News Challenge",
+      "url": "https://engineering.nyu.edu/news/factchequeado-ai-local-news-challenge-cohort-ii"
+     }
+    ],
+    "mx": [],
+    "hasLn": true,
+    "hasAw": true,
+    "hasMx": false
+   },
+   "y24": [
+    {
+     "k": "Charla",
+     "t": "LatamChequea 2024: cómo usamos la tecnología contra la desinformación (lightning talk)",
+     "url": "https://chequeado.com/latamchequea2024/index.html"
+    },
+    {
+     "k": "Taller",
+     "t": "LatamChequea Innovación: cómo colaboramos para desarrollar herramientas y aprovechar la IA",
+     "url": "https://chequeado.com/latamchequea2024/index.html"
+    }
+   ]
+  },
+  "cLab": {
+   "name": "Laboratorio de IA",
+   "one": "Un laboratorio que probó IA generativa en tareas reales de redacción y publicó qué funcionó y qué no, para que otras redacciones se ahorren la prueba y error.",
+   "i": "Una guía práctica con IFCN para redacciones de chequeo de la región, y capacitación en IA para medios aliados como La Silla Vacía."
+  },
+  "alsoYear": "También ese año",
+  "wip": "En desarrollo",
+  "moreWork": "Más proyectos",
+  "alsoLabel": "Charlas y talleres",
+  "resTitle": "Investigación y guías",
+  "moreDetails": "Más detalles",
+  "cRv": {
+   "alt": "Bandeja de periodistas de Puente: preguntas derivadas y un borrador que no pasó la validación",
+   "one": "Infraestructura de IA de código abierto para que los medios locales respondan las preguntas de su comunidad en WhatsApp, el chat web y redes con su propio periodismo verificado. Modelos chicos y especializados deciden qué se puede responder solo y derivan a un periodista los temas sensibles, como inmigración.",
+   "p": "Las comunidades les hacen a los medios las mismas preguntas urgentes todos los días, y los chatbots generalistas pueden apartarse de sus fuentes en temas sensibles.",
+   "c": "Diseñé y construí un prototipo funcional con modelos chicos que corren en GPUs modestas: uno clasifica cada mensaje y revisa cada borrador contra las notas que cita, y las respuestas de los periodistas se suman a la base de conocimiento.",
+   "i": "Un prototipo funcional, con licencia Apache, para medios en español que informan a comunidades latinas en EE.UU. Se eliminan los datos personales, las conversaciones vencen a la semana y cualquiera puede borrar la suya."
+  },
+  "cIa": {
+   "name": "IA Impulsa",
+   "one": "Un programa con el apoyo de la Patrick J. McGovern Foundation que ayuda a medios en español de EE.UU. y Puerto Rico a adoptar IA en sus propios términos: herramientas, flujos de trabajo y sus propias políticas de uso de IA.",
+   "i": ""
+  },
+  "method": {
+   "label": "Método",
+   "steps": [
+    {
+     "n": "1",
+     "h": "Partir de un problema real",
+     "d": "Algo con lo que una organización lidia todos los días, trabajado con quienes lo viven.",
+     "more": true
+    },
+    {
+     "n": "2",
+     "h": "Construirlo en conjunto",
+     "d": "Prototipar y probar en el trabajo real con organizaciones aliadas, en sus idiomas y flujos de trabajo.",
+     "more": true
+    },
+    {
+     "n": "3",
+     "h": "Hacerlo crecer en colaboración",
+     "d": "A medida que se suman organizaciones, la herramienta y lo que aprendemos crecen con ellas en la red.",
+     "more": false
+    }
+   ]
+  },
+  "stats2": [
+   {
+    "n": "11",
+    "l": "herramientas y programas desde 2018"
+   },
+   {
+    "n": "~1M",
+    "l": "personas al año usan el Desgrabador"
+   },
+   {
+    "n": "13",
+    "l": "redacciones usan el asistente de IA"
+   },
+   {
+    "n": "7",
+    "l": "países donde se usa Chequeabot"
+   }
+  ],
+  "prLabel": "Principios",
+  "hl": {
+   "guide": {
+    "k": "Guía · Chequeado e IFCN · 2025",
+    "t": "IA generativa en redacciones de fact-checking: guía práctica",
+    "d": "Co-coordinada desde el Laboratorio de IA: nueve meses de pruebas en tareas reales de redacción, con qué funcionó y qué no.",
+    "url": "https://chequeado.com/wp-content/uploads/2025/02/Guia-LAB-IFCN.pdf"
+   },
+   "paper": {
+    "k": "Investigación · IEEE SCCC 2023",
+    "t": "Towards Automated Fact-Checking: detección de frases chequeables en español",
+    "d": "Saralegui y Tommasel. Paper con revisión de pares a partir de mi tesis de ingeniería, la investigación detrás de la detección de frases de Chequeabot.",
+    "url": "https://researchr.org/publication/SaraleguiT23"
+   }
+  },
+  "tlProj": "Proyectos",
+  "tlAward": "Premios y programas",
+  "timeline": [
+   {
+    "y": "2018",
+    "items": [
+     {
+      "n": "Chequeabot",
+      "href": "#p-chq",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     }
+    ]
+   },
+   {
+    "y": "2019",
+    "items": [
+     {
+      "n": "Desgrabador",
+      "href": "#p-des",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Google.org AI Impact Challenge",
+      "href": "https://www.poynter.org/fact-checking/2019/these-fact-checkers-won-2-million-to-implement-ai-in-their-newsrooms/",
+      "c": "#55575E",
+      "w": "500",
+      "r": "2px",
+      "dot": "#C2410C"
+     }
+    ]
+   },
+   {
+    "y": "2020",
+    "items": [
+     {
+      "n": "Chequeabot impulsa la mitad de los chequeos a políticos",
+      "href": "#p-chq",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     }
+    ]
+   },
+   {
+    "y": "2021",
+    "items": [
+     {
+      "n": "Tesis sobre detección de frases chequeables",
+      "href": "https://researchr.org/publication/SaraleguiT23",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     }
+    ]
+   },
+   {
+    "y": "2023",
+    "items": [
+     {
+      "n": "Monitoreo",
+      "href": "#p-mon",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "NYU AI & Local News Challenge",
+      "href": "https://engineering.nyu.edu/news/factchequeado-ai-local-news-challenge-cohort-ii",
+      "c": "#55575E",
+      "w": "500",
+      "r": "2px",
+      "dot": "#C2410C"
+     }
+    ]
+   },
+   {
+    "y": "2024",
+    "items": [
+     {
+      "n": "Laboratorio de IA",
+      "href": "#p-lab",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Asistente IA",
+      "href": "#p-asi",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Botletín Oficial",
+      "href": "#p-bot",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Hackatón Media Party, 1.er premio",
+      "href": "https://chequeado.com/especial2024/index.html",
+      "c": "#55575E",
+      "w": "500",
+      "r": "2px",
+      "dot": "#C2410C"
+     }
+    ]
+   },
+   {
+    "y": "2026",
+    "items": [
+     {
+      "n": "Datilia",
+      "href": "#p-dat",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Nunchi",
+      "href": "#p-nun",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Puente (WIP)",
+      "href": "#p-rv",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "Tendencias regionales",
+      "href": "#p-pan",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "IA para medios latinos",
+      "href": "#p-ia",
+      "c": "#0E0F12",
+      "w": "600",
+      "r": "999px",
+      "dot": "#1F3BF5"
+     },
+     {
+      "n": "DATA360 Global Challenge, ganador",
+      "href": "https://chequeado.com/datilia-convierte-una-frase-que-circula-en-un-grafico-que-la-explica-y-encima-se-gano-un-premio/",
+      "c": "#55575E",
+      "w": "500",
+      "r": "2px",
+      "dot": "#C2410C"
+     },
+     {
+      "n": "IPI Global AI Accelerator",
+      "href": "https://ipi.media/meet-15-media-in-ipis-first-global-ai-accelerator-2026-cohort/",
+      "c": "#55575E",
+      "w": "500",
+      "r": "2px",
+      "dot": "#C2410C"
+     }
+    ]
+   }
+  ],
+  "howTitle": "Construir en conjunto",
+  "howSub": "El método y los principios detrás de cada proyecto.",
+  "principles": [
+   {
+    "h": "Con las comunidades, no para ellas",
+    "d": "Cada herramienta parte de un problema concreto de quienes la van a usar."
+   },
+   {
+    "h": "Soberanía a través de la cooperación",
+    "d": "La infraestructura compartida da a las organizaciones chicas una autonomía que solas no podrían construir."
+   },
+   {
+    "h": "Abierta y para compartir",
+    "d": "Siempre que se puede, el código, los prompts y los aprendizajes se publican para que otros los reutilicen y mejoren."
+   },
+   {
+    "h": "Responsable por defecto",
+    "d": "Revisión humana, privacidad y políticas de uso de IA claras desde el primer día, incluso ayudando a las organizaciones con las que trabajo a escribir las suyas."
+   },
+   {
+    "h": "Hecha para durar",
+    "d": "Pensada para el mantenimiento, la documentación y la sostenibilidad, para que las herramientas sigan sirviendo cuando termina el proyecto."
+   }
+  ],
+  "inPractice": "En la práctica",
+  "togTitle": "Construido con las redacciones",
+  "togSub": "Las personas que van a usar y mantener una herramienta participan desde la primera conversación hasta el día en que pasa a ser suya.",
+  "steps": [
+   {
+    "h": "Escuchar en la redacción",
+    "d": "Partir de los flujos reales, sentándose con editores y periodistas."
+   },
+   {
+    "h": "Co-diseñar la pieza",
+    "d": "Prototipar con medios aliados, en sus idiomas y con sus reglas."
+   },
+   {
+    "h": "Probar en el trabajo diario",
+    "d": "Pilotear en producción real y ajustar con quienes la usan."
+   },
+   {
+    "h": "Abrirla y entregarla",
+    "d": "Publicar componentes documentados que otros puedan adaptar y mantener."
+   }
+  ],
+  "evTitle": "Dónde pasó esto",
+  "evidence": [
+   {
+    "text": "Asistente co-desarrollado con La Silla Vacía (Colombia), Comprova (Brasil) y Factchequeado (EE.UU.)",
+    "url": "https://github.com/chequeado/asistente-ia-plugin"
+   },
+   {
+    "text": "Chequeabot adoptado por chequeadores de 7 países, entre ellos Verificat en Cataluña",
+    "url": "https://chequeado.com/chequeabot"
+   },
+   {
+    "text": "Capacitación en IA para la redacción de La Silla Vacía, con el programa GROW de IFCN",
+    "url": "https://www.lasillavacia.com/sobre-nosotros/laboratorio-de-inteligencia-artificial/lista-de-recursos-para-redacciones-que-quieren-empezar-a-usar-ia/"
+   },
+   {
+    "text": "Trabajo de innovación con la red de chequeadores LatamChequea",
+    "url": "https://latamchequea.com/innovacion"
+   }
+  ],
+  "jTitle": "Construyendo IA para el periodismo desde 2018",
+  "jSub": "Mucho antes de que la IA generativa llegara a todos lados.",
+  "miles": [
+   {
+    "y": "2018",
+    "h": "Llego a Chequeado",
+    "d": "Co-construí la solución detrás de lo que Chequeado llamó el primer chequeo en vivo del mundo con transcripción automática.",
+    "u": "https://chequeado.com/hicimos-el-primer-chequeo-en-vivo-del-mundo-con-transcripcion-automatica/"
+   },
+   {
+    "y": "2019",
+    "h": "Abierto desde el inicio",
+    "d": "El Desgrabador se abre al público y lidero la ingeniería del eje en español del Google.org AI Impact Challenge.",
+    "u": "https://www.poynter.org/fact-checking/2019/these-fact-checkers-won-2-million-to-implement-ai-in-their-newsrooms/"
+   },
+   {
+    "y": "2021",
+    "h": "Investigación",
+    "d": "Mi tesis sobre detección de frases chequeables en español, publicada después en IEEE SCCC 2023.",
+    "u": "https://researchr.org/publication/SaraleguiT23"
+   },
+   {
+    "y": "2023",
+    "h": "Más allá de las fronteras",
+    "d": "Chequeabot se usa en 7 países y lidero el equipo de Monitoreo en el NYU AI & Local News Challenge.",
+    "u": "https://chequeado.com/chequeabot"
+   },
+   {
+    "y": "2024",
+    "h": "Laboratorio de IA",
+    "d": "El Laboratorio de IA de Chequeado, una charla y un taller en LatamChequea, y el primer premio en la hackatón de Media Party.",
+    "u": "https://chequeado.com/especial2024/index.html"
+   },
+   {
+    "y": "2026",
+    "h": "Infraestructura",
+    "d": "CTO de Factchequeado. Datilia gana el DATA360 y Nunchi debuta en Media Party.",
+    "u": "https://www.lanacion.com.ar/economia/IA/volumen-y-velocidad-no-implican-calidad-la-nacion-clarin-e-infobae-debatieron-en-la-media-party-2026-nid30102026/"
+   }
+  ],
+  "osTitle": "Código abierto e investigación",
+  "repos": [
+   {
+    "name": "chequeado/asistente-ia-plugin",
+    "d": "El asistente de IA abierto para redacciones, una extensión de Chrome.",
+    "role": "Desarrollador principal",
+    "url": "https://github.com/chequeado/asistente-ia-plugin"
+   },
+   {
+    "name": "chequeado/datilia",
+    "d": "Agente de IA que contrasta afirmaciones estadísticas con Data360 del Banco Mundial.",
+    "role": "Desarrollador principal",
+    "url": "https://github.com/chequeado/datilia"
+   },
+   {
+    "name": "chequeado/chequeabot-legacy",
+    "d": "Los primeros módulos abiertos de Chequeabot, incluida la detección de frases.",
+    "role": "Contribuidor central",
+    "url": "https://github.com/chequeado/chequeabot-legacy"
+   },
+   {
+    "name": "chequeado/desgrabador",
+    "d": "La primera versión pública del Desgrabador (2019).",
+    "role": "Autor",
+    "url": "https://github.com/chequeado/desgrabador"
+   },
+   {
+    "name": "chequeado/desgrabador-new-back",
+    "d": "Back end del relanzamiento del Desgrabador en 2025.",
+    "role": "Contribuidor",
+    "url": "https://github.com/chequeado/desgrabador-new-back"
+   },
+   {
+    "name": "chequeado/botletin-oficial",
+    "d": "Extrae y resume con IA el Boletín Oficial de Argentina.",
+    "role": "Contribuidor",
+    "url": "https://github.com/chequeado/botletin-oficial"
+   },
+   {
+    "name": "deteccion-automatica-de-frases-chequeables",
+    "d": "El código de mi tesis sobre detección de frases chequeables en español.",
+    "role": "Autor",
+    "url": "https://github.com/joacosaralegui/deteccion-automatica-de-frases-chequeables"
+   }
+  ],
+  "paperTag": "Paper con revisión de pares",
+  "recTitle": "Reconocimientos",
+  "awards": [
+   {
+    "y": "2026",
+    "t": "DATA360 Global Challenge",
+    "url": "https://chequeado.com/datilia-convierte-una-frase-que-circula-en-un-grafico-que-la-explica-y-encima-se-gano-un-premio/"
+   },
+   {
+    "y": "2026",
+    "t": "IPI Global AI Accelerator",
+    "url": "https://ipi.media/meet-15-media-in-ipis-first-global-ai-accelerator-2026-cohort/"
+   },
+   {
+    "y": "2026",
+    "t": "News Product Management Certification",
+    "url": "https://newsproduct.org/news-product-management-certification"
+   },
+   {
+    "y": "2024",
+    "t": "JournalismAI Innovation Challenge",
+    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+   },
+   {
+    "y": "2024",
+    "t": "Hackatón de Media Party",
+    "url": "https://chequeado.com/especial2024/index.html"
+   },
+   {
+    "y": "2023",
+    "t": "NYU AI & Local News Challenge",
+    "url": "https://engineering.nyu.edu/news/factchequeado-ai-local-news-challenge-cohort-ii"
+   },
+   {
+    "y": "2019",
+    "t": "Google.org AI Impact Challenge",
+    "url": "https://www.poynter.org/fact-checking/2019/these-fact-checkers-won-2-million-to-implement-ai-in-their-newsrooms/"
+   }
+  ],
+  "wrTitle": "En los medios",
+  "writing": [
+   {
+    "m": "SIP · 2026",
+    "t": "Más allá del experimento: Nunchi como ejemplo de IA integrada con las audiencias",
+    "url": "https://www.sipiapa.org/mas-alla-del-experimento-como-integrar-la-ia-y-reconectar-las-audiencias-n1301568"
+   },
+   {
+    "m": "La Nación · Media Party 2026",
+    "t": "Chequeado presenta Datilia y Nunchi",
+    "url": "https://www.lanacion.com.ar/economia/IA/volumen-y-velocidad-no-implican-calidad-la-nacion-clarin-e-infobae-debatieron-en-la-media-party-2026-nid30102026/"
+   },
+   {
+    "m": "Laboratorio de Periodismo · 2026",
+    "t": "De herramienta interna a recurso para la sostenibilidad: el camino del Desgrabador",
+    "url": "https://laboratoriodeperiodismo.org/de-herramienta-interna-a-recurso-para-la-sustentabilidad-el-camino-del-desgrabador-de-chequeado/"
+   },
+   {
+    "m": "LatAm Journalism Review",
+    "t": "Medios que crearon herramientas de IA y ahora las convierten en negocios",
+    "url": "https://latamjournalismreview.org/articles/these-news-outlets-built-ai-tools-to-solve-newsroom-problems-now-theyre-turning-them-into-businesses/"
+   },
+   {
+    "m": "La Opinión Austral · 2024",
+    "t": "Ganadores de la hackatón de Media Party 2024: entre ellos, Botletín Oficial",
+    "url": "https://laopinionaustral.com.ar/argentina/ganadores-del-hackaton-de-la-media-party-2024-anti-clickbait-botletin-y-chessbot-455616.html"
+   },
+   {
+    "m": "JournalismAI · 2024",
+    "t": "Building AI accessibility for fact-checkers",
+    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+   },
+   {
+    "m": "Charla · LatamChequea 2024",
+    "t": "Cómo estamos usando la tecnología para luchar contra la desinformación (lightning talk)",
+    "url": "https://chequeado.com/latamchequea2024/index.html"
+   },
+   {
+    "m": "Laboratorio de Periodismo · 2024",
+    "t": "Cuándo es importante (de verdad) sumar un laboratorio de IA en una redacción",
+    "url": "https://laboratoriodeperiodismo.org/cuando-es-importante-de-verdad-sumar-un-laboratorio-de-inteligencia-artificial-en-una-redaccion/"
+   }
+  ],
+  "research": [
+   {
+    "m": "Chequeado e IFCN · 2025",
+    "t": "IA generativa en redacciones de fact-checking: guía práctica (co-coordinador)",
+    "url": "https://chequeado.com/wp-content/uploads/2025/02/Guia-LAB-IFCN.pdf"
+   },
+   {
+    "m": "Laboratorio de IA de Chequeado · 2024",
+    "t": "Redactar borradores de notas a partir de documentos extensos con IA generativa",
+    "url": "https://chequeado.com/aprendizajes-sobre-el-potencial-de-la-ia-generativa-para-redactar-borradores-de-notas-en-base-a-documentos-extensos/"
+   },
+   {
+    "m": "Chequeado · 2024",
+    "t": "Cómo los chequeadores podemos aprovechar el impulso de la IA generativa",
+    "url": "https://chequeado.com/como-los-chequeadores-podemos-aprovechar-el-impulso-de-la-inteligencia-artificial-generativa/"
+   }
+  ],
+  "cvSub": "Experiencia y formación",
+  "roles": [
+   {
+    "title": "Chief Technology Officer",
+    "org": "Factchequeado",
+    "when": "2026 – hoy",
+    "bullets": [
+     {
+      "text": "Lidero la tecnología de una red de más de 145 medios locales, organizaciones comunitarias y creadores que informan a comunidades latinas."
+     },
+     {
+      "text": "Estoy a cargo de renovar la infraestructura tecnológica de Factchequeado y de supervisar sus desarrollos externos."
+     }
+    ]
+   },
+   {
+    "title": "Jefe de Producto e IA",
+    "org": "Chequeado",
+    "when": "2023 – 2026",
+    "bullets": [
+     {
+      "text": "Lideré Chequeabot por más de cinco años y lo rehice de punta a punta."
+     },
+     {
+      "text": "Creé y reinventé el Desgrabador: cerca de un millón de personas al año, con planes pagos que ayudan a financiar el periodismo de Chequeado."
+     },
+     {
+      "text": "Convertí mi proyecto final del News Product Alliance en el asistente de IA que hoy usan 13 redacciones."
+     },
+     {
+      "text": "Lideré el Laboratorio de IA de Chequeado, co-construí Datilia y lideré el equipo de Monitoreo para Factchequeado."
+     },
+     {
+      "text": "Llevé al equipo de Chequeado al primer premio de la hackatón de Media Party 2024 con Botletín Oficial."
+     }
+    ]
+   },
+   {
+    "title": "Ingeniero full-stack y de IA",
+    "org": "Chequeado",
+    "when": "2018 – 2022",
+    "bullets": [
+     {
+      "text": "Escribí la primera versión del Desgrabador y la abrí al público."
+     },
+     {
+      "text": "Fui ingeniero líder del eje en español del proyecto ganador del Google.org AI Impact Challenge."
+     },
+     {
+      "text": "Desarrollé y operé las aplicaciones web y la infraestructura en la nube de Chequeado; acompañé a desarrolladores junior."
+     }
+    ]
+   }
+  ],
+  "eduTitle": "Formación",
+  "edu": [
+   {
+    "text": "News Product Management Certification — News Product Alliance con la Craig Newmark Graduate School of Journalism, CUNY"
+   },
+   {
+    "text": "Ingeniería de Sistemas — UNICEN, Argentina (2021). Tesis sobre automatización del chequeo, publicada en IEEE SCCC 2023"
+   },
+   {
+    "text": "Español (nativo) · Inglés (profesional)"
+   }
+  ],
+  "ctTitle": "¿Construís tecnología compartida para la información de interés público? Hablemos.",
+  "ctPlace": "Buenos Aires · español e inglés",
+  "aboutLabel": "Quién soy",
+  "moreInfo": "Más info",
+  "prev": "Anterior",
+  "next": "Siguiente"
+ }
+}

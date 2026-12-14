@@ -1,0 +1,9 @@
+@import "tailwindcss";
+html{scroll-behavior:smooth}
+body{margin:0;background:#FAFAF7}
+a{color:#1F3BF5;text-decoration:none}
+a:hover{color:#0E1FA8;text-decoration:underline;text-underline-offset:3px}
+mark{background:linear-gradient(104deg,rgba(255,225,77,0) 0.9%,#FFE14D 2.4%,#FFE14D 97%,rgba(255,225,77,0) 98.5%) 0 85%/100% 76% no-repeat;color:inherit;padding:0 .12em;border-radius:.2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+article{transition:transform .25s ease,box-shadow .25s ease}
+article:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
