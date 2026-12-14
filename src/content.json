@@ -143,13 +143,23 @@
      "k": "Talk",
      "t": "FITS Bogotá 2025: technology for critical digital citizenship",
      "url": "https://www.linkedin.com/in/joacosaralegui/recent-activity/all/"
+    },
+    {
+     "k": "Course",
+     "t": "JournalismAI Academy LatAm 2025: Module 3, generative AI for journalism",
+     "url": "https://www.journalismai.info/blog/20-innovadores-en-medios-de-latam-se-sumarn-a-la-academia-de-journalismai"
+    },
+    {
+     "k": "Talk",
+     "t": "UNICEN 2025: AI in service of journalism and public debate",
+     "url": "https://exa.unicen.edu.ar/charlas-abiertas-sobre-inteligencia-artificial-periodismo-debate-publico-y-transformacion-de-procesos/"
     }
    ],
    "y23": [
     {
      "k": "Talk",
      "t": "FITS 2023: “Technology and community: innovation against disinformation” (lightning talk)",
-     "url": "https://www.fits.ong/industriasculturales"
+     "url": "https://www.youtube.com/watch?v=lsrpg1oZpvo"
     }
    ],
    "rv": {
@@ -198,6 +208,11 @@
     "aw": [],
     "hasAw": false,
     "mx": [
+     {
+      "k": "Story",
+      "t": "Second edition: 27 newsrooms from 11 states and Puerto Rico",
+      "url": "https://factchequeado.com/institucional/20261203/27-medios-de-11-estados-y-puerto-rico-participan-en-impulsa-ia-2-el-programa-de-aceleracion-de-innovacion-de-factchequeado/"
+     },
      {
       "k": "Press",
       "t": "Factchequeado and the Patrick J. McGovern Foundation partner to advance AI for good in Latino communities",
@@ -417,7 +432,7 @@
      {
       "y": "2024",
       "t": "JournalismAI Innovation Challenge",
-      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado-esp"
      },
      {
       "y": "2026",
@@ -429,7 +444,7 @@
      {
       "k": "Press",
       "t": "JournalismAI: building AI accessibility for fact-checkers",
-      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado-esp"
      }
     ],
     "hasLn": true,
@@ -703,7 +718,7 @@
     "k": "Research · IEEE SCCC 2023",
     "t": "Towards Automated Fact-Checking: detecting checkable statements in Spanish",
     "d": "Saralegui & Tommasel. Peer-reviewed paper from my engineering thesis, the research behind Chequeabot’s claim detection.",
-    "url": "https://researchr.org/publication/SaraleguiT23"
+    "url": "https://www.researchgate.net/publication/375679450_Towards_Automated_Fact-Checking_An_Exploratory_Study_on_the_Detection_of_Checkable_Statements_in_Spanish"
    }
   },
   "tlProj": "Projects",
@@ -761,7 +776,7 @@
     "items": [
      {
       "n": "Thesis on detecting checkable claims",
-      "href": "https://researchr.org/publication/SaraleguiT23",
+      "href": "https://www.researchgate.net/publication/375679450_Towards_Automated_Fact-Checking_An_Exploratory_Study_on_the_Detection_of_Checkable_Statements_in_Spanish",
       "c": "#0E0F12",
       "w": "600",
       "r": "999px",
@@ -972,7 +987,7 @@
     "y": "2021",
     "h": "Research",
     "d": "My thesis on detecting checkable claims in Spanish, later published at IEEE SCCC 2023.",
-    "u": "https://researchr.org/publication/SaraleguiT23"
+    "u": "https://www.researchgate.net/publication/375679450_Towards_Automated_Fact-Checking_An_Exploratory_Study_on_the_Detection_of_Checkable_Statements_in_Spanish"
    },
    {
     "y": "2023",
@@ -1059,12 +1074,12 @@
    {
     "y": "2024",
     "t": "JournalismAI Innovation Challenge",
-    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado-esp"
    },
    {
     "y": "2024",
     "t": "Media Party Hackathon",
-    "url": "https://chequeado.com/especial2024/index.html"
+    "url": "https://laopinionaustral.com.ar/argentina/ganadores-del-hackaton-de-la-media-party-2024-anti-clickbait-botletin-y-chessbot-45561"
    },
    {
     "y": "2023",
@@ -1107,7 +1122,7 @@
    {
     "m": "JournalismAI · 2024",
     "t": "Building AI accessibility for fact-checkers",
-    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado-esp"
    },
    {
     "m": "Talk · LatamChequea 2024",
@@ -1118,6 +1133,11 @@
     "m": "Laboratorio de Periodismo · 2024",
     "t": "When to (really) add an AI lab to a newsroom",
     "url": "https://laboratoriodeperiodismo.org/cuando-es-importante-de-verdad-sumar-un-laboratorio-de-inteligencia-artificial-en-una-redaccion/"
+   },
+   {
+    "m": "JournalismAI · 2025",
+    "t": "JournalismAI Impact Report 2025",
+    "url": "https://static1.squarespace.com/static/64d60527c01ae7106f2646e9/t/6809d1f080a3bd27f0c5e8fb/1745474067327/JournalismAI+Impact+Report+2025+HR.pdf"
    }
   ],
   "research": [
@@ -1354,13 +1374,23 @@
      "k": "Charla",
      "t": "FITS Bogotá 2025: tecnología para el ejercicio digital de una ciudadanía crítica",
      "url": "https://www.linkedin.com/in/joacosaralegui/recent-activity/all/"
+    },
+    {
+     "k": "Curso",
+     "t": "Academia JournalismAI LatAm 2025: Módulo 3, IA generativa para el periodismo",
+     "url": "https://www.journalismai.info/blog/20-innovadores-en-medios-de-latam-se-sumarn-a-la-academia-de-journalismai"
+    },
+    {
+     "k": "Charla",
+     "t": "UNICEN 2025: inteligencia artificial al servicio del periodismo y el debate público",
+     "url": "https://exa.unicen.edu.ar/charlas-abiertas-sobre-inteligencia-artificial-periodismo-debate-publico-y-transformacion-de-procesos/"
     }
    ],
    "y23": [
     {
      "k": "Charla",
      "t": "FITS 2023: “Tecnología y comunidad: la innovación frente a la desinformación” (charla relámpago)",
-     "url": "https://www.fits.ong/industriasculturales"
+     "url": "https://www.youtube.com/watch?v=lsrpg1oZpvo"
     }
    ],
    "rv": {
@@ -1409,6 +1439,11 @@
     "aw": [],
     "hasAw": false,
     "mx": [
+     {
+      "k": "Nota",
+      "t": "Segunda edición: 27 medios de 11 estados y Puerto Rico",
+      "url": "https://factchequeado.com/institucional/20261203/27-medios-de-11-estados-y-puerto-rico-participan-en-impulsa-ia-2-el-programa-de-aceleracion-de-innovacion-de-factchequeado/"
+     },
      {
       "k": "Prensa",
       "t": "Factchequeado y la Patrick J. McGovern Foundation se asocian para impulsar la IA para el bien en comunidades latinas",
@@ -1628,7 +1663,7 @@
      {
       "y": "2024",
       "t": "JournalismAI Innovation Challenge",
-      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado-esp"
      },
      {
       "y": "2026",
@@ -1640,7 +1675,7 @@
      {
       "k": "Prensa",
       "t": "JournalismAI: IA accesible para chequeadores",
-      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+      "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado-esp"
      }
     ],
     "hasLn": true,
@@ -1914,7 +1949,7 @@
     "k": "Investigación · IEEE SCCC 2023",
     "t": "Towards Automated Fact-Checking: detección de frases chequeables en español",
     "d": "Saralegui y Tommasel. Paper con revisión de pares a partir de mi tesis de ingeniería, la investigación detrás de la detección de frases de Chequeabot.",
-    "url": "https://researchr.org/publication/SaraleguiT23"
+    "url": "https://www.researchgate.net/publication/375679450_Towards_Automated_Fact-Checking_An_Exploratory_Study_on_the_Detection_of_Checkable_Statements_in_Spanish"
    }
   },
   "tlProj": "Proyectos",
@@ -1972,7 +2007,7 @@
     "items": [
      {
       "n": "Tesis sobre detección de frases chequeables",
-      "href": "https://researchr.org/publication/SaraleguiT23",
+      "href": "https://www.researchgate.net/publication/375679450_Towards_Automated_Fact-Checking_An_Exploratory_Study_on_the_Detection_of_Checkable_Statements_in_Spanish",
       "c": "#0E0F12",
       "w": "600",
       "r": "999px",
@@ -2183,7 +2218,7 @@
     "y": "2021",
     "h": "Investigación",
     "d": "Mi tesis sobre detección de frases chequeables en español, publicada después en IEEE SCCC 2023.",
-    "u": "https://researchr.org/publication/SaraleguiT23"
+    "u": "https://www.researchgate.net/publication/375679450_Towards_Automated_Fact-Checking_An_Exploratory_Study_on_the_Detection_of_Checkable_Statements_in_Spanish"
    },
    {
     "y": "2023",
@@ -2270,12 +2305,12 @@
    {
     "y": "2024",
     "t": "JournalismAI Innovation Challenge",
-    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado-esp"
    },
    {
     "y": "2024",
     "t": "Hackatón de Media Party",
-    "url": "https://chequeado.com/especial2024/index.html"
+    "url": "https://laopinionaustral.com.ar/argentina/ganadores-del-hackaton-de-la-media-party-2024-anti-clickbait-botletin-y-chessbot-45561"
    },
    {
     "y": "2023",
@@ -2318,7 +2353,7 @@
    {
     "m": "JournalismAI · 2024",
     "t": "Building AI accessibility for fact-checkers",
-    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado"
+    "url": "https://www.journalismai.info/programmes/innovation/innovation-challenge-2024/chequeado-esp"
    },
    {
     "m": "Charla · LatamChequea 2024",
@@ -2329,6 +2364,11 @@
     "m": "Laboratorio de Periodismo · 2024",
     "t": "Cuándo es importante (de verdad) sumar un laboratorio de IA en una redacción",
     "url": "https://laboratoriodeperiodismo.org/cuando-es-importante-de-verdad-sumar-un-laboratorio-de-inteligencia-artificial-en-una-redaccion/"
+   },
+   {
+    "m": "JournalismAI · 2025",
+    "t": "Reporte de impacto 2025 de JournalismAI",
+    "url": "https://static1.squarespace.com/static/64d60527c01ae7106f2646e9/t/6809d1f080a3bd27f0c5e8fb/1745474067327/JournalismAI+Impact+Report+2025+HR.pdf"
    }
   ],
   "research": [
