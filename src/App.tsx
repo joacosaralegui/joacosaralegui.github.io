@@ -80,6 +80,19 @@ function Carousel({ title, prev, next, children }: { title: string; prev: string
   )
 }
 
+const SOCIAL = [
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/joacosaralegui/', d: 'M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z' },
+  { label: 'GitHub', href: 'https://github.com/joacosaralegui', d: 'M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.21.69.82.57A12 12 0 0 0 12 .3' },
+]
+
+function Social({ className = '', size = 18 }: { className?: string; size?: number }) {
+  return <div className={`flex items-center gap-3 ${className}`}>
+    {SOCIAL.map(s => <a key={s.label} href={s.href} target="_blank" rel="noopener" aria-label={s.label} title={s.label} className="!text-[#3A3C42] transition-colors hover:!text-[#1F3BF5]">
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={s.d} /></svg>
+    </a>)}
+  </div>
+}
+
 export default function App() {
   const [lang, setLang] = useState<'en' | 'es'>('en')
   const [menu, setMenu] = useState(false)
@@ -98,6 +111,7 @@ export default function App() {
 <nav aria-label={t.navLabel} className="hidden items-center gap-6 text-[15px] font-medium md:flex">
 {(t.nav || []).map((n: any, i: number) => <a key={i} href={n.href} className="!text-[#3A3C42]">{n.label}</a>)}
 </nav>
+<Social className="hidden md:flex" />
 <div role="group" aria-label="Language" className="flex overflow-hidden rounded-full border-[1.5px] border-[#0E0F12]">
 <button type="button" onClick={setEn} aria-pressed={isEn} style={css(enStyle)}>EN</button>
 <button type="button" onClick={setEs} aria-pressed={isEs} style={css(esStyle)}>ES</button>
@@ -115,6 +129,7 @@ export default function App() {
 {menu && <motion.nav id="mobile-nav" aria-label={t.navLabel} initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.3, ease }} className="overflow-hidden border-t border-[#E2E1DB] md:hidden">
 <div className="flex flex-col px-6 py-2">
 {(t.nav || []).map((n: any, i: number) => <a key={i} href={n.href} onClick={() => setMenu(false)} className="border-b border-[#ECEAE3] py-4 text-2xl font-bold !text-[#0E0F12] !no-underline last:border-0">{n.label}</a>)}
+<Social className="gap-5 py-5" size={24} />
 </div>
 </motion.nav>}
 </AnimatePresence>
