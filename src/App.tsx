@@ -1,6 +1,6 @@
 // Generated from the Claude Design artifact by conv.py, then edited by hand.
 import { Fragment, useRef, useState, type ElementType, type ReactNode, type CSSProperties } from 'react'
-import { motion, useReducedMotion } from 'motion/react'
+import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import content from './content.json'
 
 const css = (s: string): CSSProperties =>
@@ -82,6 +82,7 @@ function Carousel({ title, prev, next, children }: { title: string; prev: string
 
 export default function App() {
   const [lang, setLang] = useState<'en' | 'es'>(navigator.language.startsWith('es') ? 'es' : 'en')
+  const [menu, setMenu] = useState(false)
   const t: any = lang === 'es' ? content.ES : content.EN
   const isEn = lang === 'en', isEs = lang === 'es'
   const enStyle = isEn ? on : off, esStyle = isEs ? on : off
@@ -90,17 +91,33 @@ export default function App() {
   return (
 <div style={{background: "#FAFAF7", color: "#0E0F12", fontFamily: "'Schibsted Grotesk', system-ui, sans-serif", fontSize: "17px", lineHeight: "1.6", minHeight: "100vh"}}>
 
-<header style={{position: "sticky", top: "0", zIndex: "10", background: "rgba(250,250,247,0.94)", backdropFilter: "blur(8px)", borderBottom: "1px solid #E2E1DB"}}>
-<div style={{maxWidth: "1200px", margin: "0 auto", padding: "14px 32px", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "12px 28px"}}>
-<a href="#top" style={{fontWeight: "800", fontSize: "19px", letterSpacing: "-0.02em", color: "#0E0F12"}}>Joaquín Saralegui</a>
-<nav aria-label={t.navLabel} style={{display: "flex", flexWrap: "wrap", alignItems: "center", gap: "6px 22px", fontSize: "15px", fontWeight: "500"}}>
-{(t.nav || []).map((n: any, i: number) => <Fragment key={i}><a href={n.href} style={{color: "#3A3C42"}}>{n.label}</a></Fragment>)}
-<div role="group" aria-label="Language" style={{display: "flex", border: "1.5px solid #0E0F12", borderRadius: "999px", overflow: "hidden", marginLeft: "6px"}}>
+<header className="sticky top-0 z-20 border-b border-[#E2E1DB] bg-[rgba(250,250,247,0.94)] backdrop-blur-md">
+<div className="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-6 py-3.5 md:px-8">
+<a href="#top" onClick={() => setMenu(false)} className="text-[19px] font-extrabold tracking-[-0.02em] !text-[#0E0F12] !no-underline">Joaquín Saralegui</a>
+<div className="flex items-center gap-4 md:gap-6">
+<nav aria-label={t.navLabel} className="hidden items-center gap-6 text-[15px] font-medium md:flex">
+{(t.nav || []).map((n: any, i: number) => <a key={i} href={n.href} className="!text-[#3A3C42]">{n.label}</a>)}
+</nav>
+<div role="group" aria-label="Language" className="flex overflow-hidden rounded-full border-[1.5px] border-[#0E0F12]">
 <button type="button" onClick={setEn} aria-pressed={isEn} style={css(enStyle)}>EN</button>
 <button type="button" onClick={setEs} aria-pressed={isEs} style={css(esStyle)}>ES</button>
 </div>
-</nav>
+<button type="button" aria-label="Menu" aria-expanded={menu} aria-controls="mobile-nav" onClick={() => setMenu(!menu)} className="grid h-10 w-10 cursor-pointer place-items-center rounded-full border-0 bg-transparent md:hidden">
+<span className="relative block h-3.5 w-5">
+<span className={`absolute left-0 block h-0.5 w-5 bg-[#0E0F12] transition-all duration-300 ${menu ? 'top-1.5 rotate-45' : 'top-0'}`} />
+<span className={`absolute left-0 top-1.5 block h-0.5 w-5 bg-[#0E0F12] transition-opacity duration-300 ${menu ? 'opacity-0' : ''}`} />
+<span className={`absolute left-0 block h-0.5 w-5 bg-[#0E0F12] transition-all duration-300 ${menu ? 'top-1.5 -rotate-45' : 'top-3'}`} />
+</span>
+</button>
 </div>
+</div>
+<AnimatePresence>
+{menu && <motion.nav id="mobile-nav" aria-label={t.navLabel} initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.3, ease }} className="overflow-hidden border-t border-[#E2E1DB] md:hidden">
+<div className="flex flex-col px-6 py-2">
+{(t.nav || []).map((n: any, i: number) => <a key={i} href={n.href} onClick={() => setMenu(false)} className="border-b border-[#ECEAE3] py-4 text-2xl font-bold !text-[#0E0F12] !no-underline last:border-0">{n.label}</a>)}
+</div>
+</motion.nav>}
+</AnimatePresence>
 </header>
 
 <Hero t={t} />
