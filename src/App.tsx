@@ -81,7 +81,7 @@ function Carousel({ title, prev, next, children }: { title: string; prev: string
 }
 
 export default function App() {
-  const [lang, setLang] = useState<'en' | 'es'>(navigator.language.startsWith('es') ? 'es' : 'en')
+  const [lang, setLang] = useState<'en' | 'es'>('en')
   const [menu, setMenu] = useState(false)
   const t: any = lang === 'es' ? content.ES : content.EN
   const isEn = lang === 'en', isEs = lang === 'es'
