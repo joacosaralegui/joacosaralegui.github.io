@@ -131,9 +131,6 @@ export default function App() {
 <h2 className="m-0 text-base font-bold text-[#1F3BF5]">{t.missionLabel}</h2>
 {(t.mission || []).map((p: any, i: number) => <p key={i} className="m-0 text-[19px] leading-[1.6] text-[#2A2C31]">{p.text}</p>)}
 </div>
-<figure className="m-0 md:col-span-2">
-<img loading="lazy" src="/img/taller-latamchequea.jpg" alt="Joaquín Saralegui leading an innovation workshop at LatamChequea" className="block aspect-[21/9] w-full rounded-[18px] object-cover object-[50%_35%]" />
-</figure>
 </Reveal>
 
 <Reveal as="section" id="work" style={{maxWidth: "1200px", margin: "80px auto 0", padding: "96px 32px 96px", background: "#EFEDE6", boxShadow: "0 0 0 100vmax #EFEDE6", clipPath: "inset(0 -100vmax)"}}>
@@ -261,6 +258,7 @@ export default function App() {
 <div style={{display: "flex", flexDirection: "column", gap: "14px", minWidth: "0"}}>
 <span style={{fontSize: "13px", fontWeight: "700", color: "#55575E"}}>{t.resTitle}</span>
 <ul style={{margin: "0", padding: "0", listStyle: "none", display: "flex", flexDirection: "column", gap: "6px"}}>{([t.hl.guide, t.hl.paper]).map((aw: any, i: number) => <Fragment key={i}><li style={{display: "flex", flexDirection: "column", gap: "2px", padding: "8px 0", borderTop: "1px solid #ECEAE3"}}><span style={{fontSize: "12px", fontWeight: "700", letterSpacing: "0.06em", textTransform: "uppercase", color: "#8A8C92"}}>{i ? "Paper" : aw.k.split(" · ")[0]}</span><a href={aw.url} style={{minWidth: "0", fontSize: "16px", lineHeight: "1.4", fontWeight: "500", color: "#2A2C31", textDecoration: "underline", textDecorationColor: "#C9C8C1", textUnderlineOffset: "3px"}}>{aw.t}</a></li></Fragment>)}</ul>
+<img loading="lazy" src="/img/taller-latamchequea.jpg" alt="Joaquín Saralegui leading an innovation workshop at LatamChequea" className="mt-4 block aspect-[4/3] w-full rounded-2xl object-cover object-[40%_40%]" />
 </div>
 <div style={{display: "flex", flexDirection: "column", gap: "14px", minWidth: "0"}}>
 <span style={{fontSize: "13px", fontWeight: "700", color: "#55575E"}}>{t.alsoLabel}</span>
