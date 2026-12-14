@@ -23,7 +23,7 @@
   "h1a": "Technology to amplify ",
   "h1mark": "the people we trust",
   "h1b": ".",
-  "lead": "For many years I've helped journalists, fact-checkers, creators and community organizations put technology to work for their communities. I've led the teams, alliances and open tools that let them adopt AI on their own terms. Now I'm bringing those tools together in one open platform, so any small newsroom can use AI safely to serve its community.",
+  "lead": "For many years I've helped journalists, fact-checkers, creators and community organizations put technology to work for their communities. I've led the teams, alliances and open tools that let them adopt AI on their own terms. Now I'm bringing those tools together in one open platform, so small outlets, creators and community organizations can use AI safely to serve their communities.",
   "since": "Since 2018, long before generative AI went mainstream, I’ve been building technology for public-interest journalism, always in alliance: starting small with one newsroom, then opening and expanding what works.",
   "reach": "Tools used by fact-checkers, newsrooms and creators from Argentina to the United States, and by about a million people a year.",
   "ctaWork": "See the work",
@@ -55,10 +55,10 @@
   "missionQ": "The newsrooms closest to their communities should have the best tools.",
   "mission": [
    {
-    "text": "AI has made building software cheaper than ever. What's still scarce is the expertise to make it fit a newsroom's work and community. It costs more than most small outlets can pay."
+    "text": "AI has made building software cheaper than ever. What's still scarce is the expertise to make it fit an organization's work and community. It costs more than most small outlets, creators and civil society organizations can pay."
    },
    {
-    "text": "That's what my team brings. We build tools alongside the people who use them and gather them in one open platform, where each newsroom takes what it needs, keeps control of its data and shares its progress with everyone."
+    "text": "That's what my team brings. We build tools alongside the people who use them and gather them in one open platform, where each organization takes what it needs, keeps control of its data and shares its progress with everyone."
    }
   ],
   "workTitle": "Work",
@@ -1254,7 +1254,7 @@
   "h1a": "Tecnología para potenciar ",
   "h1mark": "a la gente en la que confiamos",
   "h1b": ".",
-  "lead": "Hace años ayudo a periodistas, chequeadores, creadores y organizaciones comunitarias a poner la tecnología al servicio de sus comunidades. Lideré los equipos, las alianzas y las herramientas abiertas que les permiten adoptar la IA en sus propios términos. Ahora estoy reuniendo esas herramientas en una plataforma abierta, para que cualquier medio chico pueda usar IA de forma segura al servicio de su comunidad.",
+  "lead": "Hace años ayudo a periodistas, chequeadores, creadores y organizaciones comunitarias a poner la tecnología al servicio de sus comunidades. Lideré los equipos, las alianzas y las herramientas abiertas que les permiten adoptar la IA en sus propios términos. Ahora estoy reuniendo esas herramientas en una plataforma abierta, para que medios chicos, creadores y organizaciones comunitarias puedan usar IA de forma segura al servicio de sus comunidades.",
   "since": "Desde 2018, mucho antes de que la IA generativa llegara a todos lados, construyo tecnología para el periodismo de interés público, siempre en alianza: empezar chico con una redacción, y después abrir y expandir lo que funciona.",
   "reach": "Herramientas que usan chequeadores, redacciones y creadores desde Argentina hasta Estados Unidos, y cerca de un millón de personas al año.",
   "ctaWork": "Ver proyectos",
@@ -1286,10 +1286,10 @@
   "missionQ": "Los medios más cercanos a sus comunidades deberían tener las mejores herramientas.",
   "mission": [
    {
-    "text": "La IA hizo que construir software sea más barato que nunca. Lo que sigue escaseando es la experiencia para que encaje en el trabajo de un medio y en su comunidad. Cuesta más de lo que la mayoría de los medios chicos puede pagar."
+    "text": "La IA hizo que construir software sea más barato que nunca. Lo que sigue escaseando es la experiencia para que encaje en el trabajo de una organización y en su comunidad. Cuesta más de lo que la mayoría de los medios chicos, creadores y organizaciones de la sociedad civil pueden pagar."
    },
    {
-    "text": "Eso es lo que aporta mi equipo. Construimos herramientas junto a quienes las usan y las reunimos en una plataforma abierta, donde cada medio toma lo que necesita, mantiene el control de sus datos y comparte sus avances con todos."
+    "text": "Eso es lo que aporta mi equipo. Construimos herramientas junto a quienes las usan y las reunimos en una plataforma abierta, donde cada organización toma lo que necesita, mantiene el control de sus datos y comparte sus avances con todos."
    }
   ],
   "workTitle": "Proyectos",
