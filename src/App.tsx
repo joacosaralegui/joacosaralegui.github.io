@@ -303,7 +303,6 @@ export default function App() {
 <div style={{display: "flex", flexDirection: "column", gap: "8px", fontSize: "16px", fontWeight: "600"}}>
 <a href="https://www.linkedin.com/in/joacosaralegui/" target="_blank" rel="noopener" style={{color: "#FFFFFF"}}>LinkedIn ↗</a>
 <a href="https://github.com/joacosaralegui" target="_blank" rel="noopener" style={{color: "#FFFFFF"}}>GitHub ↗</a>
-<a href="https://chequeado.com/author/joaquin-saralegui/" style={{color: "#FFFFFF"}}>Chequeado ↗</a>
 <span style={{color: "#D6DCFF", fontWeight: "400"}}>{t.ctPlace}</span>
 </div>
 </div>
