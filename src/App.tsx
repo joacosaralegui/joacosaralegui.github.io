@@ -131,6 +131,9 @@ export default function App() {
 <h2 className="m-0 text-base font-bold text-[#1F3BF5]">{t.missionLabel}</h2>
 {(t.mission || []).map((p: any, i: number) => <p key={i} className="m-0 text-[19px] leading-[1.6] text-[#2A2C31]">{p.text}</p>)}
 </div>
+<figure className="m-0 md:col-span-2">
+<img loading="lazy" src="/img/taller-latamchequea.jpg" alt="Joaquín Saralegui leading an innovation workshop at LatamChequea" className="block aspect-[21/9] w-full rounded-[18px] object-cover object-[50%_35%]" />
+</figure>
 </Reveal>
 
 <Reveal as="section" id="work" style={{maxWidth: "1200px", margin: "80px auto 0", padding: "96px 32px 96px", background: "#EFEDE6", boxShadow: "0 0 0 100vmax #EFEDE6", clipPath: "inset(0 -100vmax)"}}>
